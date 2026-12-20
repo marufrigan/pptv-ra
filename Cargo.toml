@@ -1,6 +1,7 @@
 [package]
 name = "pptv-ra"
-version = "0.1.0"
+description = "Privacy-preserving transaction validation with regulatory auditability for permissioned blockchain banking"
+version = "0.2.0"
 edition = "2024"
 
 [dependencies]
@@ -11,6 +12,10 @@ merlin = "3"
 rand = "0.8"
 sha2 = "0.10"
 serde_json = "1"
+tendermint-abci = "0.41"
+tendermint-proto = "0.41"
+ureq = { version = "2", default-features = false, features = ["json"] }
+base64 = "0.22"
 
 [profile.release]
 opt-level = 3

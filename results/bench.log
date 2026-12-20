@@ -1,0 +1,242 @@
+tests: {"disclosure_any_3_of_5":true,"disclosure_below_threshold":"Some(\"below threshold\")","disclosure_share_wrong_height":"Some(\"bad share\")","disclosure_share_wrong_request":"Some(\"bad share\")","dkg_detects_bad_share":true,"dkg_rejects_n_below_2t_minus_1":true,"encoding_round_trip":true,"foreign_range_proof":"Some(\"range\")","forged_signature":"Some(\"signature\")","inconsistent_auditor_handle":"Some(\"validity\")","inconsistent_balance_handle":"Some(\"balance-handle\")","overspend_false_claim":"Some(\"balance\")","overspend_wrapped_claim":"Some(\"balance\")","receiver_decrypt_ok":true,"regulator_balance_disclosure_ok":true,"replay":"Some(\"nonce\")","sequential_tx_after_debit":true,"spend_received_funds_after_rollover":true,"tampered_commitment":"Some(\"signature\")","threshold_disclosure_ok":true,"valid_tx":true}
+{
+  "apply_ms": {
+    "mean": 0.14725302499999995,
+    "n": 200,
+    "p50": 0.127111,
+    "p95": 0.236411,
+    "sd": 0.03767023706660704
+  },
+  "baseline_ed25519": {
+    "sign_ms": {
+      "mean": 0.014783560999999988,
+      "n": 1000,
+      "p50": 0.013873000000000002,
+      "p95": 0.018468,
+      "sd": 0.0029718367361413044
+    },
+    "tx_bytes": 96,
+    "verify_ms": {
+      "mean": 0.03185495099999998,
+      "n": 1000,
+      "p50": 0.030673000000000002,
+      "p95": 0.035844,
+      "sd": 0.004391561748694763
+    }
+  },
+  "bsgs_build_s": 1.342113474,
+  "combine_3of5_ms": {
+    "mean": 11.772931570000008,
+    "n": 200,
+    "p50": 1.619349,
+    "p95": 58.763931,
+    "sd": 18.400217139420384
+  },
+  "cores": 2,
+  "create_ms": {
+    "mean": 22.12551205999999,
+    "n": 200,
+    "p50": 19.277294,
+    "p95": 32.617531,
+    "sd": 5.10109147708622
+  },
+  "disclosure_by_threshold": [
+    {
+      "ms": {
+        "mean": 15.331832450000002,
+        "n": 20,
+        "p50": 15.217612,
+        "p95": 16.079584,
+        "sd": 0.2716630093810111
+      },
+      "n": 1,
+      "t": 1
+    },
+    {
+      "ms": {
+        "mean": 16.60936635,
+        "n": 20,
+        "p50": 16.210302,
+        "p95": 24.448431,
+        "sd": 1.8594490423445402
+      },
+      "n": 3,
+      "t": 2
+    },
+    {
+      "ms": {
+        "mean": 17.41571365,
+        "n": 20,
+        "p50": 17.143952,
+        "p95": 20.375082,
+        "sd": 0.8083976895662974
+      },
+      "n": 5,
+      "t": 3
+    },
+    {
+      "ms": {
+        "mean": 17.55752245,
+        "n": 20,
+        "p50": 17.479426999999998,
+        "p95": 18.86299,
+        "sd": 0.46810024419503116
+      },
+      "n": 7,
+      "t": 4
+    },
+    {
+      "ms": {
+        "mean": 17.80191675,
+        "n": 20,
+        "p50": 17.749655,
+        "p95": 19.047027,
+        "sd": 0.3740811213695331
+      },
+      "n": 9,
+      "t": 5
+    },
+    {
+      "ms": {
+        "mean": 19.75339305,
+        "n": 20,
+        "p50": 19.297257000000002,
+        "p95": 26.866194,
+        "sd": 1.7342496112363837
+      },
+      "n": 13,
+      "t": 7
+    }
+  ],
+  "dkg": [
+    {
+      "broadcast_bytes": 1760,
+      "n": 5,
+      "p2p_bytes": 1280,
+      "per_party_ms": 2.1713394399999997,
+      "rounds": 3,
+      "t": 3,
+      "total_ms_all_parties": {
+        "mean": 10.8566972,
+        "n": 5,
+        "p50": 10.257238000000001,
+        "p95": 13.341061,
+        "sd": 1.2460523866702231
+      }
+    },
+    {
+      "broadcast_bytes": 4320,
+      "n": 9,
+      "p2p_bytes": 4608,
+      "per_party_ms": 4.7991588,
+      "rounds": 3,
+      "t": 5,
+      "total_ms_all_parties": {
+        "mean": 43.19242920000001,
+        "n": 5,
+        "p50": 42.151577,
+        "p95": 47.887504,
+        "sd": 2.926682621764199
+      }
+    },
+    {
+      "broadcast_bytes": 7904,
+      "n": 13,
+      "p2p_bytes": 9984,
+      "per_party_ms": 8.796822169230769,
+      "rounds": 3,
+      "t": 7,
+      "total_ms_all_parties": {
+        "mean": 114.35868819999999,
+        "n": 5,
+        "p50": 111.548654,
+        "p95": 128.65905,
+        "sd": 7.60833573109414
+      }
+    },
+    {
+      "broadcast_bytes": 18144,
+      "n": 21,
+      "p2p_bytes": 26880,
+      "per_party_ms": 22.11001524761905,
+      "rounds": 3,
+      "t": 11,
+      "total_ms_all_parties": {
+        "mean": 464.31032020000004,
+        "n": 5,
+        "p50": 469.42683400000004,
+        "p95": 554.085857,
+        "sd": 54.19404204290611
+      }
+    }
+  ],
+  "iters": 200,
+  "parallel_verify": [
+    {
+      "threads": 1,
+      "tx_per_s": 192.88113566128243
+    },
+    {
+      "threads": 2,
+      "tx_per_s": 295.5053959412274
+    }
+  ],
+  "partial_decrypt_ms": {
+    "mean": 0.26992857499999995,
+    "n": 200,
+    "p50": 0.23790200000000003,
+    "p95": 0.39165333333333335,
+    "sd": 0.05903351947539766
+  },
+  "range_proof_bytes": 736,
+  "receiver_decrypt_ms": {
+    "mean": 10.740930589999996,
+    "n": 200,
+    "p50": 0.214169,
+    "p95": 57.992141,
+    "sd": 18.492763075161832
+  },
+  "tests": {
+    "disclosure_any_3_of_5": true,
+    "disclosure_below_threshold": "Some(\"below threshold\")",
+    "disclosure_share_wrong_height": "Some(\"bad share\")",
+    "disclosure_share_wrong_request": "Some(\"bad share\")",
+    "dkg_detects_bad_share": true,
+    "dkg_rejects_n_below_2t_minus_1": true,
+    "encoding_round_trip": true,
+    "foreign_range_proof": "Some(\"range\")",
+    "forged_signature": "Some(\"signature\")",
+    "inconsistent_auditor_handle": "Some(\"validity\")",
+    "inconsistent_balance_handle": "Some(\"balance-handle\")",
+    "overspend_false_claim": "Some(\"balance\")",
+    "overspend_wrapped_claim": "Some(\"balance\")",
+    "receiver_decrypt_ok": true,
+    "regulator_balance_disclosure_ok": true,
+    "replay": "Some(\"nonce\")",
+    "sequential_tx_after_debit": true,
+    "spend_received_funds_after_rollover": true,
+    "tampered_commitment": "Some(\"signature\")",
+    "threshold_disclosure_ok": true,
+    "valid_tx": true
+  },
+  "tx_bytes": {
+    "mean": 2136.0,
+    "n": 200,
+    "p50": 2136.0,
+    "p95": 2136.0,
+    "sd": 0.0
+  },
+  "verify_breakdown_ms": {
+    "balance": 0.5506818800000002,
+    "range": 2.3298824049999984,
+    "signature": 0.16046765499999993,
+    "validity": 1.1381362600000007
+  },
+  "verify_ms": {
+    "mean": 4.1809994449999985,
+    "n": 200,
+    "p50": 3.652992,
+    "p95": 6.281934000000001,
+    "sd": 0.9752260524312438
+  }
+}

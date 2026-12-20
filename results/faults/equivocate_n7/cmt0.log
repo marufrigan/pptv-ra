@@ -1,0 +1,2 @@
+E[2026-12-20|14:14:08.344] failed to process message                    module=consensus height=4 round=0 peer=29a67bd563babd535e3a8ad3b2a541c9e2b870cb msg_type=*consensus.VoteMessage err="conflicting votes from validator 8DDF091EF5D7C508672B5FD49791606BCB44B751"
+E[2026-12-20|14:15:07.068] failed to process message                    module=consensus height=59 round=0 peer=29a67bd563babd535e3a8ad3b2a541c9e2b870cb msg_type=*consensus.VoteMessage err="conflicting votes from validator 8DDF091EF5D7C508672B5FD49791606BCB44B751"

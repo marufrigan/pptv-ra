@@ -1,0 +1,2 @@
+E[2026-12-20|14:28:27.431] Error dialing peer                           module=p2p err="auth failure: secret conn failed: read tcp 127.0.0.1:44628->127.0.0.1:30003: read: connection reset by peer"
+E[2026-12-20|14:28:27.494] Error dialing peer                           module=p2p err="auth failure: secret conn failed: EOF"

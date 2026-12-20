@@ -1,0 +1,6 @@
+E[2026-12-20|12:36:55.664] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26706: connect: connection refused"
+E[2026-12-20|12:36:55.909] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26676: connect: connection refused"
+E[2026-12-20|12:36:56.235] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26746: connect: connection refused"
+E[2026-12-20|12:39:16.423] failed to write responses                    module=rpc-server err="write tcp 127.0.0.1:26657->127.0.0.1:57488: i/o timeout"
+E[2026-12-20|12:39:16.423] failed to write responses                    module=rpc-server err="write tcp 127.0.0.1:26657->127.0.0.1:58654: i/o timeout"
+E[2026-12-20|12:39:16.423] failed to write responses                    module=rpc-server err="write tcp 127.0.0.1:26657->127.0.0.1:34398: i/o timeout"

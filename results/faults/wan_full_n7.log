@@ -1,0 +1,1 @@
+{"out": "/home/claude/gh-pptv-ra/results/faults/wan_full_n7", "heights": [3, 14], "applied": 1601, "stats0": {"applied": 1601, "disputes": 0, "dropped": 0, "evidence_accepted": 0, "evidence_rejected": 0, "fallbacks": 0, "height": 14, "pipeline": 0, "requests_denied": 0, "requests_logged": 0, "verifications": 1601, "verify_ms": 22602.745774000003}}

@@ -1,0 +1,5 @@
+E[2026-12-20|14:30:54.167] SendTimeout                                  module=blocksync peer=b6206cb0ee446e91c252136dfbd3ee599ca4b56f reason="peer did not send us anything" timeout=15s
+E[2026-12-20|14:32:22.298] Stopping abci.socketClient for error: read message: EOF module=abci-client connection=query
+E[2026-12-20|14:32:22.298] Stopping abci.socketClient for error: read message: EOF module=abci-client connection=mempool
+E[2026-12-20|14:32:22.298] Stopping abci.socketClient for error: read message: EOF module=abci-client connection=consensus
+E[2026-12-20|14:32:22.298] query connection terminated. Did the application crash? Please restart CometBFT module=proxy err="read message: EOF"

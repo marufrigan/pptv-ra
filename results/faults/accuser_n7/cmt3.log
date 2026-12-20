@@ -1,0 +1,1 @@
+E[2026-12-20|14:10:13.234] SendTimeout                                  module=blocksync peer=d5e5a21f239bd223cf8959e5e1ed86d2745e479e reason="peer did not send us anything" timeout=15s

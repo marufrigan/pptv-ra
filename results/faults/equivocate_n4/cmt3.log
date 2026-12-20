@@ -1,0 +1,2 @@
+E[2026-12-20|14:12:16.547] found conflicting vote from ourselves; did you unsafe_reset a validator? module=consensus height=4 round=0 type=SIGNED_MSG_TYPE_PRECOMMIT
+E[2026-12-20|14:12:16.547] failed to process message                    module=consensus height=5 round=0 peer=ceb32e4ee914d0e31ae76bcf6b61e5167d95d60e msg_type=*consensus.VoteMessage err="conflicting votes from validator B2982FF7EB363883EC69B348743BC65F5583957E"

@@ -2,33 +2,69 @@
 
 Prototype and evaluation code for the paper *A Privacy-Preserving and Auditable Transaction Validation Framework for Permissioned Blockchain Banking Systems* (M. Farhan).
 
-## What is implemented (`src/`)
-- **Committed account model**: balances and amounts as twisted ElGamal ciphertexts over Ristretto255, with decryption handles for sender, receiver and regulator committee; 32-bit limbs; available/pending balances with owner rollover.
-- **Algorithm 1** (`protocol::create_tx`): limb commitments, handles, ciphertext-validity sigma proofs, balance-equality sigma proof, aggregated 4 x 32-bit Bulletproof, Ed25519 signature.
-- **Algorithm 2** (`protocol::verify_tx`): nonce, signature, validity, balance and range checks (no plaintext).
-- **Algorithm 4** (`protocol::partial_decrypt`, `combine_disclose`): t-of-n regulator committee with Chaum-Pedersen (DLEQ) proofs bound to the logged request id.
-- 13 security/correctness tests and micro-benchmarks (`src/main.rs`).
+PPTV-RA is a confidential interbank ledger. Amounts and balances are twisted ElGamal ciphertexts, validators check zero-knowledge proofs instead of reading plaintext, and a regulator committee can open a transfer or a balance only after the request is logged on the chain. The application runs on CometBFT through ABCI++, and the cost of proof verification is shared among validators with signed, attributable verdicts.
 
-No trusted setup is required.
+## What is implemented
 
-## Run
+| Part | Where |
+|---|---|
+| Committed account model, Algorithm 1 (create) and Algorithm 2 (verify): limb commitments, handles for sender, receiver and regulator, validity proofs for the amount and remaining-balance handles, balance-equality proof, aggregated 4 x 32-bit Bulletproof, Ed25519 | `src/crypto.rs`, `src/protocol.rs` |
+| Dealer-free regulator key: two joint-Feldman sharings and Bar-Ilan–Beaver inversion, so holders end with shares of the inverse key | `src/dkg.rs` |
+| Logged threshold disclosure (Algorithm 4): DLEQ-proven partial decryptions bound to request, transaction, logging height and target (amount or balance) | `src/protocol.rs` |
+| ABCI++ application (Algorithms 3 and 5): full or sharded verification, signed verdicts in vote extensions, fallback verification, evidence E1 to E4, quarantine and validator power updates | `src/state.rs`, `src/bin/pptv-node.rs` |
+| Tooling: key and stream generator, open-loop load generator, regulator/holder client, delay and bandwidth proxy for WAN emulation | `src/bin/pptv-gen.rs`, `pptv-load.rs`, `pptv-audit.rs`, `linkproxy.rs` |
+| Correctness and security tests (21) and micro-benchmarks | `src/bin/bench.rs` |
+| Testnet driver, sweeps, fault injection, analysis | `scripts/` |
+| Analytical models of detection, committee safety and latency | `sim/trust_model.py`, `sim/latency_model.py` |
+
+No trusted setup is needed.
+
+## Running
+
+Requires Rust 1.75 or later, CometBFT 0.38.x on the `PATH` (or `COMETBFT=/path/to/cometbft`), and Python 3.10 or later with numpy and matplotlib.
+
 ```bash
-cargo run --release -- 200 results/crypto_bench.json          # tests + benchmarks
-python3 sim/simulate.py results/crypto_bench.json results/sim.json   # consensus, trust, quorum simulation
-cd figures/scripts && python3 fig_arch.py && python3 fig_seq.py && python3 fig_misc.py && python3 fig_results.py
+cargo build --release
+target/release/bench 200 results/crypto_bench.json        # 21 tests and micro-benchmarks
+bash scripts/make_master.sh                              # keys and pre-signed transfer streams
+bash scripts/sweep_lan.sh                                # throughput and latency, n = 4, 7, 10, full and sharded
+bash scripts/run_faults.sh                               # lazy, beyond-f, false INVALID, equivocation, crash, adaptive, audit, WAN
+python3 scripts/analyse.py results/lan > results/lan/analysis.json
+python3 scripts/analyse_faults.py results/faults
+python3 sim/trust_model.py results/model.json
+python3 sim/latency_model.py results/crypto_bench.json results/latency_model.json
+cd figures/scripts && python3 fig_arch.py && python3 fig_misc.py && python3 fig_rev.py && python3 fig_eval.py && python3 flatten.py
 ```
-Requires Rust 1.75+ and Python 3.10+ with numpy and matplotlib.
 
-## Key results (2 vCPU container)
+A single run, for example four validators in sharded mode with one lazy validator and a faulty sender:
+
+```bash
+python3 scripts/testnet.py --nodes 4 --mode sharded --behaviour 3:lazy --rate 25 --seconds 60 \
+    --reuse-net /tmp/master_fault --out results/example
+```
+
+### About the testbed
+
+The reported runs use one host with 2 vCPUs. Every validator is a separate CometBFT process with its own application process, connected over TCP; wide-area runs put the delay and bandwidth proxy on every peer link. Because all validators share two cores, absolute throughput is a lower bound and the verification work per validator, not the peak, is the result. `scripts/testnet.py` writes ordinary CometBFT configuration, so the same runs work across machines by replacing `127.0.0.1` with host addresses.
+
+## Key results (one host, 2 vCPU)
+
 | Quantity | Value |
 |---|---|
-| Prove transfer | 23.9 ms |
-| Verify transfer | 4.11 ms (range 2.54, validity 0.80, balance 0.62, signature 0.15) |
-| Record size | 1,808 bytes (range proof 736) |
-| Verification throughput | 254 tx/s per core |
-| 3-of-5 disclosure | 13.4 ms |
-| Honest nodes falsely excluded (simulation) | 0 of 500 runs |
-| Rounds with Byzantine share above 1/3 | 1.9% gated vs 100% static |
+| Tests | 21 of 21 pass |
+| Prove / verify a transfer | 22.1 ms / 4.18 ms |
+| Record size | 2,136 bytes (range proof 736) |
+| 3-of-5 disclosure | 11.8 ms |
+| Dealer-free key generation, 5 holders | 10.9 ms in total, 3 rounds |
+| Verifications per transfer and validator, sharded, n = 4 / 7 / 10 | 0.50 / 0.43 / 0.42 |
+| Peak throughput full vs sharded, n = 4 | 54.6 vs 81.9 transfers/s |
+| Lazy verifier caught after (n = 4 / 7 / 10) | 1.6 / 2.3 / 2.5 invalid transfers |
+| Crashed validator excluded | never |
 
-## Layout
-`src/` prototype · `sim/` Monte Carlo simulator · `results/` outputs reported in the paper · `figures/` diagrams and charts with their scripts.
+## Results folder
+
+`results/crypto_bench.json` micro-benchmarks · `results/lan/` LAN sweep (per-block logs, submissions, summaries) · `results/faults/` fault-injection runs · `results/model.json`, `results/latency_model.json` model outputs.
+
+## Licence
+
+No licence has been chosen yet; please contact the author before reuse.

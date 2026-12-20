@@ -1,0 +1,1 @@
+{"out": "/home/claude/gh-pptv-ra/results/faults/lazy_n10_r2", "heights": [3, 40], "applied": 1314, "stats0": {"applied": 1314, "disputes": 12, "dropped": 12, "evidence_accepted": 0, "evidence_rejected": 0, "fallbacks": 113, "height": 40, "pipeline": 0, "requests_denied": 0, "requests_logged": 0, "verifications": 528, "verify_ms": 13260.616349999997}}
