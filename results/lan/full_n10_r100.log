@@ -1,0 +1,1 @@
+{"out": "/home/claude/gh-pptv-ra/results/lan/full_n10_r100", "heights": [3, 7], "applied": 2998, "stats0": {"applied": 1915, "disputes": 0, "dropped": 0, "evidence_accepted": 0, "evidence_rejected": 0, "fallbacks": 0, "height": 7, "pipeline": 0, "requests_denied": 0, "requests_logged": 0, "verifications": 1915, "verify_ms": 43071.632637}}

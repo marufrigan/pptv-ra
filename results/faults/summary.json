@@ -1,0 +1,1436 @@
+{
+ "runs": {
+  "accuser_n7": {
+   "run": "accuser_n7",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "6:accuser:0.2"
+   ],
+   "heights": [
+    3,
+    63
+   ],
+   "applied": 1501,
+   "dropped": 0,
+   "fallbacks": 4,
+   "disputes": 4,
+   "verifications_node0": 524,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 8,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 9,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 9,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 11.41948540040474,
+   "audits": [],
+   "leak": null
+  },
+  "adaptive_n7": {
+   "run": "adaptive_n7",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "6:lazy-after:40"
+   ],
+   "heights": [
+    3,
+    75
+   ],
+   "applied": 1314,
+   "dropped": 23,
+   "fallbacks": 89,
+   "disputes": 23,
+   "verifications_node0": 622,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 43,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 8.736760217820597,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 43,
+     "from": 5,
+     "blocks": 39,
+     "invalid_seen": 13.0
+    }
+   ]
+  },
+  "audit_n4": {
+   "run": "audit_n4",
+   "nodes": 4,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    41
+   ],
+   "applied": 501,
+   "dropped": 0,
+   "fallbacks": 0,
+   "disputes": 0,
+   "verifications_node0": 261,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 132,
+     "holder": 3,
+     "kind": "E3 share without a logged request",
+     "validator": 2
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    3
+   ],
+   "min_eligible": 3,
+   "tps": 6.660551190523671,
+   "audits": [
+    {
+     "combine_ms": 1.582549,
+     "committed_height": 84,
+     "holder_ms": [
+      2.097531,
+      1.486192,
+      1.297706
+     ],
+     "logged_height": 84,
+     "matches": true,
+     "opened": 23079,
+     "receiver_decrypts": 23079,
+     "req_id": 1,
+     "request_to_final_ms": 748.0783210000001,
+     "target": "Amount",
+     "total_ms": 2022.022588
+    },
+    {
+     "combine_ms": 78.581687,
+     "committed_height": 88,
+     "holder_ms": [
+      1.67776,
+      1.178667,
+      1.159034
+     ],
+     "logged_height": 88,
+     "matches": null,
+     "opened": 1125899641171131,
+     "receiver_decrypts": null,
+     "req_id": 2,
+     "request_to_final_ms": 689.899981,
+     "target": "Balance",
+     "total_ms": 1971.96061
+    },
+    {
+     "combine_ms": 11.410005000000002,
+     "committed_height": 92,
+     "holder_ms": [
+      1.3663239999999999,
+      1.025258,
+      1.0073720000000002
+     ],
+     "logged_height": 92,
+     "matches": true,
+     "opened": 530756707,
+     "receiver_decrypts": 530756707,
+     "req_id": 3,
+     "request_to_final_ms": 940.369367,
+     "target": "Amount",
+     "total_ms": 2358.641801
+    },
+    {
+     "combine_ms": 87.023056,
+     "committed_height": 96,
+     "holder_ms": [
+      1.918567,
+      2.4996189999999996,
+      1.351418
+     ],
+     "logged_height": 96,
+     "matches": null,
+     "opened": 1125898961195830,
+     "receiver_decrypts": null,
+     "req_id": 4,
+     "request_to_final_ms": 760.855908,
+     "target": "Balance",
+     "total_ms": 2251.938834
+    },
+    {
+     "combine_ms": 1.414999,
+     "committed_height": 100,
+     "holder_ms": [
+      0.974961,
+      0.804526,
+      0.901641
+     ],
+     "logged_height": 100,
+     "matches": true,
+     "opened": 16454471,
+     "receiver_decrypts": 16454471,
+     "req_id": 5,
+     "request_to_final_ms": 733.2972970000001,
+     "target": "Amount",
+     "total_ms": 2147.599797
+    },
+    {
+     "combine_ms": 66.750529,
+     "committed_height": 104,
+     "holder_ms": [
+      1.831634,
+      1.102781,
+      1.0342689999999999
+     ],
+     "logged_height": 104,
+     "matches": null,
+     "opened": 1125899906834453,
+     "receiver_decrypts": null,
+     "req_id": 6,
+     "request_to_final_ms": 758.531033,
+     "target": "Balance",
+     "total_ms": 2280.292018
+    },
+    {
+     "combine_ms": 1.4899900000000001,
+     "committed_height": 108,
+     "holder_ms": [
+      1.32265,
+      0.974205,
+      0.793735
+     ],
+     "logged_height": 108,
+     "matches": true,
+     "opened": 5778,
+     "receiver_decrypts": 5778,
+     "req_id": 7,
+     "request_to_final_ms": 653.2447380000001,
+     "target": "Amount",
+     "total_ms": 2220.309515
+    },
+    {
+     "combine_ms": 54.776875000000004,
+     "committed_height": 112,
+     "holder_ms": [
+      1.31399,
+      1.278834,
+      1.4178890000000002
+     ],
+     "logged_height": 112,
+     "matches": null,
+     "opened": 1125898192793288,
+     "receiver_decrypts": null,
+     "req_id": 8,
+     "request_to_final_ms": 564.256765,
+     "target": "Balance",
+     "total_ms": 1803.955311
+    },
+    {
+     "combine_ms": 2.5810500000000003,
+     "committed_height": 116,
+     "holder_ms": [
+      1.785106,
+      1.104198,
+      1.1869750000000001
+     ],
+     "logged_height": 116,
+     "matches": true,
+     "opened": 85354575,
+     "receiver_decrypts": 85354575,
+     "req_id": 9,
+     "request_to_final_ms": 909.428663,
+     "target": "Amount",
+     "total_ms": 2315.465429
+    },
+    {
+     "combine_ms": 87.734847,
+     "committed_height": 120,
+     "holder_ms": [
+      1.7121790000000001,
+      1.517007,
+      1.213478
+     ],
+     "logged_height": 120,
+     "matches": null,
+     "opened": 1125899803325447,
+     "receiver_decrypts": null,
+     "req_id": 10,
+     "request_to_final_ms": 761.262706,
+     "target": "Balance",
+     "total_ms": 2152.447562
+    },
+    {
+     "combine_ms": 1.143842,
+     "committed_height": 124,
+     "holder_ms": [
+      1.71956,
+      1.363842,
+      0.951814
+     ],
+     "logged_height": 124,
+     "matches": true,
+     "opened": 1371306,
+     "receiver_decrypts": 1371306,
+     "req_id": 11,
+     "request_to_final_ms": 810.384139,
+     "target": "Amount",
+     "total_ms": 2080.131202
+    },
+    {
+     "combine_ms": 89.889411,
+     "committed_height": 128,
+     "holder_ms": [
+      1.24386,
+      1.217807,
+      1.271522
+     ],
+     "logged_height": 128,
+     "matches": null,
+     "opened": 1125899640594896,
+     "receiver_decrypts": null,
+     "req_id": 12,
+     "request_to_final_ms": 896.794694,
+     "target": "Balance",
+     "total_ms": 2250.050048
+    }
+   ],
+   "leak": {
+    "eligible": [
+     0,
+     1,
+     3
+    ],
+    "offences": [
+     {
+      "height": 132,
+      "holder": 3,
+      "kind": "E3 share without a logged request",
+      "validator": 2
+     }
+    ],
+    "reported_at": "132",
+    "txid": "27cb8d1a6dcf2bf8786750406da7f74a140f8f8d3233ef5495b662398cac91f1"
+   }
+  },
+  "beyond_f_k2f1": {
+   "run": "beyond_f_k2f1",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "2f1",
+   "behaviour": [
+    "4:lazy",
+    "5:lazy",
+    "6:lazy"
+   ],
+   "heights": [
+    3,
+    93
+   ],
+   "applied": 1314,
+   "dropped": 29,
+   "fallbacks": 151,
+   "disputes": 27,
+   "verifications_node0": 1013,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 10,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 61,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 61,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 70,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 4,
+   "tps": 8.622782783308287,
+   "audits": [],
+   "leak": null
+  },
+  "beyond_f_kf1": {
+   "run": "beyond_f_kf1",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "4:lazy",
+    "5:lazy",
+    "6:lazy"
+   ],
+   "heights": [
+    3,
+    101
+   ],
+   "applied": 1314,
+   "dropped": 32,
+   "fallbacks": 306,
+   "disputes": 29,
+   "verifications_node0": 795,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 10,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 13,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 67,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 73,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 79,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 4,
+   "tps": 8.69570971947402,
+   "audits": [],
+   "leak": null
+  },
+  "crash_n7": {
+   "run": "crash_n7",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    35
+   ],
+   "applied": 1501,
+   "dropped": 0,
+   "fallbacks": 465,
+   "disputes": 0,
+   "verifications_node0": 947,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "min_eligible": 7,
+   "tps": 12.224122485544425,
+   "audits": [],
+   "leak": null
+  },
+  "equivocate_n4": {
+   "run": "equivocate_n4",
+   "nodes": 4,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    59
+   ],
+   "applied": 869,
+   "dropped": 0,
+   "fallbacks": 9,
+   "disputes": 0,
+   "verifications_node0": 315,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 5,
+     "holder": null,
+     "kind": "E1 duplicate vote",
+     "validator": 3
+    },
+    {
+     "height": 6,
+     "holder": null,
+     "kind": "E1 duplicate vote",
+     "validator": 3
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 3,
+   "tps": 24.212198044077905,
+   "audits": [],
+   "leak": null
+  },
+  "equivocate_n7": {
+   "run": "equivocate_n7",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    40
+   ],
+   "applied": 1001,
+   "dropped": 0,
+   "fallbacks": 0,
+   "disputes": 0,
+   "verifications_node0": 363,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 5,
+     "holder": null,
+     "kind": "E1 duplicate vote",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 11.232298749971948,
+   "audits": [],
+   "leak": null
+  },
+  "lazy_n10_r1": {
+   "run": "lazy_n10_r1",
+   "nodes": 10,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "9:lazy"
+   ],
+   "heights": [
+    3,
+    45
+   ],
+   "applied": 1314,
+   "dropped": 13,
+   "fallbacks": 100,
+   "disputes": 13,
+   "verifications_node0": 518,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 10,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 9
+    },
+    {
+     "height": 43,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 9
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "min_eligible": 9,
+   "tps": 8.646670965873945,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 10,
+     "from": 5,
+     "blocks": 6,
+     "invalid_seen": 2.0
+    },
+    {
+     "height": 43,
+     "from": 31,
+     "blocks": 13,
+     "invalid_seen": 5.0
+    }
+   ]
+  },
+  "lazy_n10_r2": {
+   "run": "lazy_n10_r2",
+   "nodes": 10,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "9:lazy"
+   ],
+   "heights": [
+    3,
+    40
+   ],
+   "applied": 1314,
+   "dropped": 12,
+   "fallbacks": 113,
+   "disputes": 12,
+   "verifications_node0": 528,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 9
+    },
+    {
+     "height": 31,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 9
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "min_eligible": 9,
+   "tps": 8.704465510045907,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 7,
+     "from": 5,
+     "blocks": 3,
+     "invalid_seen": 1.0
+    },
+    {
+     "height": 31,
+     "from": 28,
+     "blocks": 4,
+     "invalid_seen": 2.0
+    }
+   ]
+  },
+  "lazy_n10_r3": {
+   "run": "lazy_n10_r3",
+   "nodes": 10,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "9:lazy"
+   ],
+   "heights": [
+    3,
+    45
+   ],
+   "applied": 1314,
+   "dropped": 13,
+   "fallbacks": 46,
+   "disputes": 13,
+   "verifications_node0": 488,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 9
+    },
+    {
+     "height": 37,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 9
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "min_eligible": 9,
+   "tps": 8.677735071521973,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 7,
+     "from": 5,
+     "blocks": 3,
+     "invalid_seen": 1.0
+    },
+    {
+     "height": 37,
+     "from": 28,
+     "blocks": 10,
+     "invalid_seen": 4.0
+    }
+   ]
+  },
+  "lazy_n4_r1": {
+   "run": "lazy_n4_r1",
+   "nodes": 4,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "3:lazy"
+   ],
+   "heights": [
+    3,
+    130
+   ],
+   "applied": 1314,
+   "dropped": 42,
+   "fallbacks": 187,
+   "disputes": 39,
+   "verifications_node0": 607,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 10,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 3
+    },
+    {
+     "height": 37,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 3
+    },
+    {
+     "height": 64,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 3
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2
+   ],
+   "min_eligible": 3,
+   "tps": 8.783011490104073,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 10,
+     "from": 5,
+     "blocks": 6,
+     "invalid_seen": 2.0
+    },
+    {
+     "height": 37,
+     "from": 31,
+     "blocks": 7,
+     "invalid_seen": 1.0
+    },
+    {
+     "height": 64,
+     "from": 58,
+     "blocks": 7,
+     "invalid_seen": 2.0
+    }
+   ]
+  },
+  "lazy_n4_r2": {
+   "run": "lazy_n4_r2",
+   "nodes": 4,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "3:lazy"
+   ],
+   "heights": [
+    3,
+    133
+   ],
+   "applied": 1314,
+   "dropped": 43,
+   "fallbacks": 111,
+   "disputes": 42,
+   "verifications_node0": 526,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 3
+    },
+    {
+     "height": 31,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 3
+    },
+    {
+     "height": 58,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 3
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2
+   ],
+   "min_eligible": 3,
+   "tps": 8.786594091450123,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 7,
+     "from": 5,
+     "blocks": 3,
+     "invalid_seen": 1.0
+    },
+    {
+     "height": 31,
+     "from": 28,
+     "blocks": 4,
+     "invalid_seen": 2.0
+    },
+    {
+     "height": 58,
+     "from": 52,
+     "blocks": 7,
+     "invalid_seen": 2.0
+    }
+   ]
+  },
+  "lazy_n4_r3": {
+   "run": "lazy_n4_r3",
+   "nodes": 4,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "3:lazy"
+   ],
+   "heights": [
+    3,
+    133
+   ],
+   "applied": 1314,
+   "dropped": 42,
+   "fallbacks": 210,
+   "disputes": 37,
+   "verifications_node0": 586,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 8,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 3
+    },
+    {
+     "height": 41,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 3
+    },
+    {
+     "height": 65,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 3
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2
+   ],
+   "min_eligible": 3,
+   "tps": 8.759883201557312,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 8,
+     "from": 5,
+     "blocks": 4,
+     "invalid_seen": 1.0
+    },
+    {
+     "height": 41,
+     "from": 29,
+     "blocks": 13,
+     "invalid_seen": 2.0
+    },
+    {
+     "height": 65,
+     "from": 62,
+     "blocks": 4,
+     "invalid_seen": 1.0
+    }
+   ]
+  },
+  "lazy_n7_r1": {
+   "run": "lazy_n7_r1",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "6:lazy"
+   ],
+   "heights": [
+    3,
+    85
+   ],
+   "applied": 1314,
+   "dropped": 27,
+   "fallbacks": 125,
+   "disputes": 27,
+   "verifications_node0": 564,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 31,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 55,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 8.710004573746694,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 7,
+     "from": 5,
+     "blocks": 3,
+     "invalid_seen": 1.0
+    },
+    {
+     "height": 31,
+     "from": 28,
+     "blocks": 4,
+     "invalid_seen": 2.0
+    },
+    {
+     "height": 55,
+     "from": 52,
+     "blocks": 4,
+     "invalid_seen": 2.0
+    }
+   ]
+  },
+  "lazy_n7_r2": {
+   "run": "lazy_n7_r2",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "6:lazy"
+   ],
+   "heights": [
+    3,
+    86
+   ],
+   "applied": 1314,
+   "dropped": 27,
+   "fallbacks": 98,
+   "disputes": 27,
+   "verifications_node0": 531,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 19,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 43,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 67,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 8.757080973008996,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 19,
+     "from": 5,
+     "blocks": 15,
+     "invalid_seen": 5.0
+    },
+    {
+     "height": 43,
+     "from": 40,
+     "blocks": 4,
+     "invalid_seen": 2.0
+    },
+    {
+     "height": 67,
+     "from": 64,
+     "blocks": 4,
+     "invalid_seen": 2.0
+    }
+   ]
+  },
+  "lazy_n7_r3": {
+   "run": "lazy_n7_r3",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "6:lazy"
+   ],
+   "heights": [
+    3,
+    84
+   ],
+   "applied": 1314,
+   "dropped": 26,
+   "fallbacks": 203,
+   "disputes": 26,
+   "verifications_node0": 600,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 34,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 61,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 8.788651002267391,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 7,
+     "from": 5,
+     "blocks": 3,
+     "invalid_seen": 1.0
+    },
+    {
+     "height": 34,
+     "from": 28,
+     "blocks": 7,
+     "invalid_seen": 3.0
+    },
+    {
+     "height": 61,
+     "from": 55,
+     "blocks": 7,
+     "invalid_seen": 3.0
+    }
+   ]
+  },
+  "norepeat_sharded_n4_r50": {
+   "run": "norepeat_sharded_n4_r50",
+   "nodes": 4,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    40
+   ],
+   "applied": 1501,
+   "dropped": 0,
+   "fallbacks": 203,
+   "disputes": 0,
+   "verifications_node0": 883,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 4,
+   "tps": 14.862563371356146,
+   "audits": [],
+   "leak": null
+  },
+  "norepeat_sharded_n7_r50": {
+   "run": "norepeat_sharded_n7_r50",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    22
+   ],
+   "applied": 1501,
+   "dropped": 0,
+   "fallbacks": 837,
+   "disputes": 0,
+   "verifications_node0": 1152,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "min_eligible": 7,
+   "tps": 13.110887889243132,
+   "audits": [],
+   "leak": null
+  },
+  "wan_full_n4": {
+   "run": "wan_full_n4",
+   "nodes": 4,
+   "mode": "full",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    23
+   ],
+   "applied": 1601,
+   "dropped": 0,
+   "fallbacks": 0,
+   "disputes": 0,
+   "verifications_node0": 1601,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 4,
+   "tps": 13.840381755939001,
+   "audits": [],
+   "leak": null
+  },
+  "wan_full_n7": {
+   "run": "wan_full_n7",
+   "nodes": 7,
+   "mode": "full",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    14
+   ],
+   "applied": 1601,
+   "dropped": 0,
+   "fallbacks": 0,
+   "disputes": 0,
+   "verifications_node0": 1601,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "min_eligible": 7,
+   "tps": 12.161679694324803,
+   "audits": [],
+   "leak": null
+  },
+  "wan_sharded_n4": {
+   "run": "wan_sharded_n4",
+   "nodes": 4,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    36
+   ],
+   "applied": 1601,
+   "dropped": 0,
+   "fallbacks": 0,
+   "disputes": 0,
+   "verifications_node0": 777,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 4,
+   "tps": 13.846486486486487,
+   "audits": [],
+   "leak": null
+  },
+  "wan_sharded_n7": {
+   "run": "wan_sharded_n7",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    23
+   ],
+   "applied": 1601,
+   "dropped": 0,
+   "fallbacks": 116,
+   "disputes": 0,
+   "verifications_node0": 735,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "min_eligible": 7,
+   "tps": 13.15767846282812,
+   "audits": [],
+   "leak": null
+  }
+ },
+ "lazy_detection": {
+  "4": {
+   "events": 9,
+   "invalid_seen_mean": 1.5555555555555556,
+   "invalid_seen_sd": 0.49690399499995325,
+   "model_mean": 2.0,
+   "blocks_mean": 6.111111111111111
+  },
+  "7": {
+   "events": 9,
+   "invalid_seen_mean": 2.3333333333333335,
+   "invalid_seen_sd": 1.1547005383792515,
+   "model_mean": 2.3333333333333335,
+   "blocks_mean": 5.666666666666667
+  },
+  "10": {
+   "events": 6,
+   "invalid_seen_mean": 2.5,
+   "invalid_seen_sd": 1.5,
+   "model_mean": 2.5,
+   "blocks_mean": 6.5
+  }
+ }
+}

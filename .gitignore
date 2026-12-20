@@ -1,2 +1,5 @@
 target/
 __pycache__/
+# testnet working directories (keys, block stores, copied transfer streams)
+results/**/net/
+results/**/*.log.bak

@@ -1,0 +1,1 @@
+{"out": "/home/claude/gh-pptv-ra/results/lan/sharded_n10_r100", "heights": [3, 9], "applied": 3000, "stats0": {"applied": 786, "disputes": 0, "dropped": 0, "evidence_accepted": 0, "evidence_rejected": 0, "fallbacks": 333, "height": 9, "pipeline": 1956, "requests_denied": 0, "requests_logged": 0, "verifications": 1419, "verify_ms": 32081.18092600002}}

@@ -1,0 +1,1 @@
+{"out": "/home/claude/gh-pptv-ra/results/faults/audit_n4", "heights": [3, 41], "applied": 501, "stats0": {"applied": 501, "disputes": 0, "dropped": 0, "evidence_accepted": 1, "evidence_rejected": 0, "fallbacks": 0, "height": 137, "pipeline": 0, "requests_denied": 0, "requests_logged": 12, "verifications": 261, "verify_ms": 2217.868540999999}}
