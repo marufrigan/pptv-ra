@@ -81,7 +81,8 @@ impl Application for App {
     fn prepare_proposal(&self, r: RequestPrepareProposal) -> ResponsePrepareProposal {
         let mut n = self.0.lock().unwrap();
         let t0 = now_ms();
-        let exts: Vec<Vec<u8>> = r.local_last_commit.map(|c| c.votes.into_iter().filter(|v| !v.vote_extension.is_empty()).map(|v| v.vote_extension.to_vec()).collect()).unwrap_or_default();
+        let mut exts: Vec<Vec<u8>> = r.local_last_commit.map(|c| c.votes.into_iter().filter(|v| !v.vote_extension.is_empty()).map(|v| v.vote_extension.to_vec()).collect()).unwrap_or_default();
+        if n.behaviour == Behaviour::Withhold { exts.clear(); } // a Byzantine proposer that leaves every verdict out
         let mem: Vec<Vec<u8>> = r.txs.into_iter().map(|t| t.to_vec()).collect();
         let txs = n.st().prepare(r.height as u64, mem, r.max_tx_bytes.max(0) as usize, exts);
         let k = txs.len(); n.tlog("prepare", r.height, now_ms() - t0, k);
@@ -96,6 +97,7 @@ impl Application for App {
             (_, Behaviour::LazyAfter(h0)) if r.height as u64 >= h0 => true,
             (Mode::Full, _) => n.st().process_full(&txs),
             (Mode::Sharded, _) => n.st().process_sharded(r.height as u64, &txs),
+            (Mode::Plain, _) => n.st().process_plain(&txs),
         };
         n.tlog("process", r.height, now_ms() - t0, txs.len());
         let s = if ok { response_process_proposal::ProposalStatus::Accept } else { response_process_proposal::ProposalStatus::Reject };
@@ -154,13 +156,14 @@ fn main() {
     let addr = arg(&args, "--abci").unwrap_or("127.0.0.1:26658".into());
     let home = arg(&args, "--home").expect("--home");
     let mut cfg = Config::default();
-    cfg.mode = match arg(&args, "--mode").as_deref() { Some("full") => Mode::Full, _ => Mode::Sharded };
+    cfg.mode = match arg(&args, "--mode").as_deref() { Some("full") => Mode::Full, Some("plain") => Mode::Plain, _ => Mode::Sharded };
     cfg.k_rule = match arg(&args, "--krule").as_deref() { Some("2f1") => KRule::TwoFPlusOne, Some("all") => KRule::All, _ => KRule::FPlusOne };
     cfg.threads = arg(&args, "--threads").map(|s| s.parse().unwrap()).unwrap_or(1);
     if let Some(q) = arg(&args, "--quarantine") { cfg.quarantine_blocks = q.parse().unwrap(); }
     if args.iter().any(|a| a == "--no-repeat") { cfg.repeat = false; }
     let behaviour = match arg(&args, "--behaviour").as_deref() {
         Some("lazy") => Behaviour::Lazy,
+        Some("withhold") => Behaviour::Withhold,
         Some(s) if s.starts_with("lazy-after:") => Behaviour::LazyAfter(s[11..].parse().unwrap()),
         Some(s) if s.starts_with("accuser:") => Behaviour::FalseAccuser(s[8..].parse().unwrap()),
         _ => Behaviour::Honest,

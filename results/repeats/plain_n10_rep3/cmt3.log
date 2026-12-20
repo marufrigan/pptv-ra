@@ -1,0 +1,3 @@
+E[2026-12-20|15:26:58.307] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26696: connect: connection refused"
+E[2026-12-20|15:26:58.413] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26726: connect: connection refused"
+E[2026-12-20|15:26:58.436] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26746: connect: connection refused"

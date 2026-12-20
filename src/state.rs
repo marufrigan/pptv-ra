@@ -21,7 +21,9 @@ use std::collections::{BTreeMap, HashMap};
 use std::time::Instant;
 
 #[derive(Clone, Copy, Debug, PartialEq)]
-pub enum Mode { Full, Sharded }
+/// Full: every validator verifies every proof. Sharded: f + 1 assigned verifiers per transfer.
+/// Plain: signatures and nonces only, no proof verification (same-hardware baseline for consensus cost).
+pub enum Mode { Full, Sharded, Plain }
 #[derive(Clone, Copy, Debug, PartialEq)]
 pub enum KRule { FPlusOne, TwoFPlusOne, All }
 
@@ -283,6 +285,14 @@ impl State {
         self.verify_jobs(refs).into_iter().all(|x| x.1)
     }
 
+    /// Plain mode: decoding, signatures and nonce sequencing only (no proof verification).
+    pub fn process_plain(&self, txs: &[Vec<u8>]) -> bool {
+        let mut parsed = vec![];
+        for b in txs { match AppTx::from_bytes(b) { Ok(AppTx::Verdicts { .. }) | Err(_) => return false, Ok(t) => { if !self.cheap_ok(&t) { return false; } parsed.push(t) } } }
+        let views = self.views(false, &parsed);
+        parsed.iter().zip(views).all(|(t, v)| match t { AppTx::Transfer(tx) => v.map(|v| v.nonce + 1 == tx.nonce).unwrap_or(false), _ => true })
+    }
+
     /// Sharded mode: structural checks only (decoding, signatures, sequencing, verdict signatures).
     pub fn process_sharded(&self, height: u64, txs: &[Vec<u8>]) -> bool {
         let keys: Vec<VerifyingKey> = self.reg.validators.iter().map(|v| v.verdict_vk).collect();
@@ -314,6 +324,7 @@ impl State {
         let behaviour = match behaviour { Behaviour::LazyAfter(h0) => if height >= h0 { Behaviour::Lazy } else { Behaviour::Honest }, b => b };
         let verdicts: Vec<(u32, u8)> = match behaviour {
             Behaviour::LazyAfter(_) => unreachable!(),
+            Behaviour::Withhold => { let refs = mine.iter().map(|(i, t, v)| (*i, t, *v)).collect(); self.verify_jobs(refs).into_iter().map(|(i, ok)| (i as u32, if ok { VALID } else { INVALID })).collect() }
             Behaviour::Honest => { let refs = mine.iter().map(|(i, t, v)| (*i, t, *v)).collect(); self.verify_jobs(refs).into_iter().map(|(i, ok)| (i as u32, if ok { VALID } else { INVALID })).collect() }
             Behaviour::Lazy => mine.iter().map(|(i, _, _)| (*i as u32, VALID)).collect(),
             Behaviour::FalseAccuser(p) => { let refs = mine.iter().map(|(i, t, v)| (*i, t, *v)).collect();
@@ -497,4 +508,4 @@ impl State {
 }
 
 #[derive(Clone, Copy, Debug, PartialEq)]
-pub enum Behaviour { Honest, Lazy, FalseAccuser(f64), LazyAfter(u64) }
+pub enum Behaviour { Honest, Lazy, FalseAccuser(f64), LazyAfter(u64), Withhold }

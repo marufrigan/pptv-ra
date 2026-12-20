@@ -57,13 +57,14 @@ The reported runs use one host with 2 vCPUs. Every validator is a separate Comet
 | 3-of-5 disclosure | 11.8 ms |
 | Dealer-free key generation, 5 holders | 10.9 ms in total, 3 rounds |
 | Verifications per transfer and validator, sharded, n = 4 / 7 / 10 | 0.50 / 0.43 / 0.42 |
-| Peak throughput full vs sharded, n = 4 | 54.6 vs 81.9 transfers/s |
+| Sustained throughput at 100 offered/s, 3 runs, n = 4: proof checks off / full / sharded | 187.7 / 55.2 / 74.9 transfers/s |
+| Proposer withholding all verdicts, n = 4 / 7 | 14.5% / 13.6% of transfers fall back; none applied wrongly |
 | Lazy verifier caught after (n = 4 / 7 / 10) | 1.6 / 2.3 / 2.5 invalid transfers |
 | Crashed validator excluded | never |
 
 ## Results folder
 
-`results/crypto_bench.json` micro-benchmarks · `results/lan/` LAN sweep (per-block logs, submissions, summaries) · `results/faults/` fault-injection runs · `results/model.json`, `results/latency_model.json` model outputs.
+`results/crypto_bench.json` micro-benchmarks · `results/lan/` LAN sweep (per-block logs, submissions, summaries) · `results/faults/` fault-injection runs · `results/repeats/` repeated saturation runs, the proof-checks-off baseline and the withholding proposer · `results/model.json`, `results/latency_model.json` model outputs.
 
 ## Licence
 

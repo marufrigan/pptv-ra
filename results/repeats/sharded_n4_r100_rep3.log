@@ -1,0 +1,1 @@
+{"out": "/home/claude/gh-pptv-ra/results/repeats/sharded_n4_r100_rep3", "heights": [3, 24], "applied": 3001, "stats0": {"applied": 3001, "disputes": 0, "dropped": 0, "evidence_accepted": 0, "evidence_rejected": 0, "fallbacks": 0, "height": 24, "pipeline": 0, "requests_denied": 0, "requests_logged": 0, "verifications": 1458, "verify_ms": 13333.629721000001}}
