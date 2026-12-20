@@ -1,0 +1,1 @@
+{"out": "/home/claude/gh-pptv-ra/results/repeats/withhold_n7_r50", "heights": [3, 21], "applied": 1501, "stats0": {"applied": 1501, "disputes": 0, "dropped": 0, "evidence_accepted": 0, "evidence_rejected": 0, "fallbacks": 204, "height": 21, "pipeline": 0, "requests_denied": 0, "requests_logged": 0, "verifications": 728, "verify_ms": 13181.677816000005}}

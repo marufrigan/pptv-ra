@@ -1,0 +1,1 @@
+{"out": "/home/claude/gh-pptv-ra/results/repeats/plain_n10_rep1", "heights": [3, 15], "applied": 8000, "stats0": {"applied": 8000, "disputes": 0, "dropped": 0, "evidence_accepted": 0, "evidence_rejected": 0, "fallbacks": 0, "height": 15, "pipeline": 0, "requests_denied": 0, "requests_logged": 0, "verifications": 0, "verify_ms": 0.0}}

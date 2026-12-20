@@ -1,0 +1,1 @@
+{"out": "/home/claude/gh-pptv-ra/results/repeats/full_n10_r100_rep3", "heights": [3, 7], "applied": 1343, "stats0": {"applied": 1343, "disputes": 0, "dropped": 0, "evidence_accepted": 0, "evidence_rejected": 0, "fallbacks": 0, "height": 7, "pipeline": 0, "requests_denied": 0, "requests_logged": 0, "verifications": 1343, "verify_ms": 27640.014642000002}}

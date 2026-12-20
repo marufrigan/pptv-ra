@@ -56,9 +56,9 @@ def port(i, k):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--nodes", type=int, default=4)
-    ap.add_argument("--mode", default="sharded", choices=["sharded", "full"])
+    ap.add_argument("--mode", default="sharded", choices=["sharded", "full", "plain"])
     ap.add_argument("--krule", default="f1")
-    ap.add_argument("--behaviour", action="append", default=[], help="index:honest|lazy|accuser:p")
+    ap.add_argument("--behaviour", action="append", default=[], help="index:honest|lazy|accuser:p|lazy-after:h|withhold")
     ap.add_argument("--banks", type=int, default=8)
     ap.add_argument("--txs", type=int, default=300)
     ap.add_argument("--rate", type=float, default=20)
@@ -185,13 +185,12 @@ def main():
     trust = abci_query(port(0, 1), "/trust")
     # Commit height of each submitted transfer, for latency.
     applied = {}
-    for ln in open(os.path.join(out, "submit.csv")).read().split("\n")[1:]:
-        if not ln:
-            continue
-        b, k, txid, ms, code = ln.split(",")
-        r = abci_query(port(0, 1), f"/tx/{txid}")
-        if r:
-            applied[txid] = r["height"]
+    ids = [ln.split(",")[2] for ln in open(os.path.join(out, "submit.csv")).read().split("\n")[1:] if ln]
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(8) as ex:
+        for txid, r in zip(ids, ex.map(lambda t: abci_query(port(0, 1), f"/tx/{t}"), ids)):
+            if r:
+                applied[txid] = r["height"]
     audits = []; leak = None
     rpcs_all = ",".join(f"http://127.0.0.1:{port(i, 1)}" for i in range(n))
     txids = list(applied.keys())
