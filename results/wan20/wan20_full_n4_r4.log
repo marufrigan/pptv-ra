@@ -1,0 +1,1 @@
+{"out": "/home/claude/gh-pptv-ra/results/wan20/wan20_full_n4_r4", "heights": [3, 38], "applied": 801, "stats0": {"applied": 801, "disputes": 0, "dropped": 0, "evidence_accepted": 0, "evidence_rejected": 0, "fallbacks": 0, "height": 38, "pipeline": 0, "requests_denied": 0, "requests_logged": 0, "verifications": 801, "verify_ms": 6252.499773999999}}

@@ -1,0 +1,2 @@
+E[2026-12-20|17:27:27.489] Error dialing peer                           module=p2p err="auth failure: secret conn failed: EOF"
+E[2026-12-20|17:27:28.291] Error dialing peer                           module=p2p err="auth failure: secret conn failed: EOF"

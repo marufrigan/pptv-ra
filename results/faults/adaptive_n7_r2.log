@@ -1,0 +1,1 @@
+{"out": "/home/claude/gh-pptv-ra/results/faults/adaptive_n7_r2", "heights": [3, 79], "applied": 1314, "stats0": {"applied": 1314, "disputes": 25, "dropped": 25, "evidence_accepted": 0, "evidence_rejected": 0, "fallbacks": 61, "height": 79, "pipeline": 0, "requests_denied": 0, "requests_logged": 0, "verifications": 592, "verify_ms": 9563.934532}}

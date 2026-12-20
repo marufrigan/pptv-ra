@@ -1,0 +1,1 @@
+{"out": "/home/claude/gh-pptv-ra/results/faults/beyond_f_k2f1_r5", "heights": [3, 96], "applied": 1314, "stats0": {"applied": 1314, "disputes": 28, "dropped": 30, "evidence_accepted": 0, "evidence_rejected": 0, "fallbacks": 244, "height": 96, "pipeline": 1, "requests_denied": 0, "requests_logged": 0, "verifications": 996, "verify_ms": 11809.994098000006}}

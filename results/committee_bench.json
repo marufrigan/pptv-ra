@@ -1,0 +1,252 @@
+{
+  "disclosure_by_threshold": [
+    {
+      "combine_ms": {
+        "mean": 13.468583685,
+        "n": 200,
+        "p50": 2.077071,
+        "p95": 64.72412800000001,
+        "sd": 20.426884103019795
+      },
+      "ms": {
+        "mean": 14.478327334999994,
+        "n": 200,
+        "p50": 3.3105779999999996,
+        "p95": 65.62961100000001,
+        "sd": 20.4491713792806
+      },
+      "n": 5,
+      "partial_ms": {
+        "mean": 0.3363002166666666,
+        "n": 200,
+        "p50": 0.361807,
+        "p95": 0.444364,
+        "sd": 0.08018848895750248
+      },
+      "t": 3
+    },
+    {
+      "combine_ms": {
+        "mean": 13.44829015,
+        "n": 200,
+        "p50": 2.01087,
+        "p95": 63.275766,
+        "sd": 20.339905572030954
+      },
+      "ms": {
+        "mean": 14.419851960000008,
+        "n": 200,
+        "p50": 3.297075,
+        "p95": 63.99838200000001,
+        "sd": 20.34860373708196
+      },
+      "n": 7,
+      "partial_ms": {
+        "mean": 0.3235696799999998,
+        "n": 200,
+        "p50": 0.295571,
+        "p95": 0.4628026666666667,
+        "sd": 0.08684127580867702
+      },
+      "t": 3
+    },
+    {
+      "combine_ms": {
+        "mean": 13.56177721,
+        "n": 200,
+        "p50": 2.266154,
+        "p95": 56.133973,
+        "sd": 19.308446650355528
+      },
+      "ms": {
+        "mean": 14.646398495000003,
+        "n": 200,
+        "p50": 3.2388209999999997,
+        "p95": 57.06383,
+        "sd": 19.36106082884454
+      },
+      "n": 7,
+      "partial_ms": {
+        "mean": 0.27101044499999993,
+        "n": 200,
+        "p50": 0.23500300000000002,
+        "p95": 0.44397125000000004,
+        "sd": 0.07269836823032534
+      },
+      "t": 4
+    },
+    {
+      "combine_ms": {
+        "mean": 17.789764554999994,
+        "n": 200,
+        "p50": 3.440919,
+        "p95": 73.153735,
+        "sd": 23.649743714330768
+      },
+      "ms": {
+        "mean": 19.685892244999998,
+        "n": 200,
+        "p50": 5.4387669999999995,
+        "p95": 75.272371,
+        "sd": 23.684396276938923
+      },
+      "n": 9,
+      "partial_ms": {
+        "mean": 0.37903944400000006,
+        "n": 200,
+        "p50": 0.38889039999999997,
+        "p95": 0.4885935999999999,
+        "sd": 0.08276548974552175
+      },
+      "t": 5
+    },
+    {
+      "combine_ms": {
+        "mean": 16.01141675,
+        "n": 200,
+        "p50": 4.846001,
+        "p95": 70.140251,
+        "sd": 21.047862838354014
+      },
+      "ms": {
+        "mean": 18.836634759999995,
+        "n": 200,
+        "p50": 8.017846,
+        "p95": 72.97865300000001,
+        "sd": 21.031432856372305
+      },
+      "n": 13,
+      "partial_ms": {
+        "mean": 0.4034259057142857,
+        "n": 200,
+        "p50": 0.39094942857142856,
+        "p95": 0.5214847142857143,
+        "sd": 0.05867601162799375
+      },
+      "t": 7
+    }
+  ],
+  "dkg": [
+    {
+      "broadcast_bytes": 1760,
+      "n": 5,
+      "offline_in_product_round": 0,
+      "p2p_bytes": 1280,
+      "per_party_ms": 3.7568235000000003,
+      "rounds": 3,
+      "t": 3,
+      "total_ms_all_parties": {
+        "mean": 18.7841175,
+        "n": 10,
+        "p50": 21.392726,
+        "p95": 22.502873,
+        "sd": 3.5892058471351365
+      }
+    },
+    {
+      "broadcast_bytes": 2464,
+      "n": 7,
+      "offline_in_product_round": 0,
+      "p2p_bytes": 2688,
+      "per_party_ms": 5.291292914285714,
+      "rounds": 3,
+      "t": 3,
+      "total_ms_all_parties": {
+        "mean": 37.0390504,
+        "n": 10,
+        "p50": 37.340295000000005,
+        "p95": 42.871955,
+        "sd": 3.8251930911900707
+      }
+    },
+    {
+      "broadcast_bytes": 2304,
+      "n": 7,
+      "offline_in_product_round": 1,
+      "p2p_bytes": 2688,
+      "per_party_ms": 6.0007842999999985,
+      "rounds": 3,
+      "t": 3,
+      "total_ms_all_parties": {
+        "mean": 42.005490099999996,
+        "n": 10,
+        "p50": 40.975364,
+        "p95": 50.322359999999996,
+        "sd": 4.03615773362034
+      }
+    },
+    {
+      "broadcast_bytes": 4320,
+      "n": 9,
+      "offline_in_product_round": 0,
+      "p2p_bytes": 4608,
+      "per_party_ms": 10.242590366666668,
+      "rounds": 3,
+      "t": 5,
+      "total_ms_all_parties": {
+        "mean": 92.1833133,
+        "n": 10,
+        "p50": 92.631886,
+        "p95": 105.505569,
+        "sd": 6.8003522250610935
+      }
+    },
+    {
+      "broadcast_bytes": 7904,
+      "n": 13,
+      "offline_in_product_round": 0,
+      "p2p_bytes": 9984,
+      "per_party_ms": 18.4694516,
+      "rounds": 3,
+      "t": 7,
+      "total_ms_all_parties": {
+        "mean": 240.10287079999998,
+        "n": 10,
+        "p50": 240.431401,
+        "p95": 279.55859,
+        "sd": 17.04309000837337
+      }
+    },
+    {
+      "broadcast_bytes": 18144,
+      "n": 21,
+      "offline_in_product_round": 0,
+      "p2p_bytes": 26880,
+      "per_party_ms": 31.241187047619047,
+      "rounds": 3,
+      "t": 11,
+      "total_ms_all_parties": {
+        "mean": 656.064928,
+        "n": 10,
+        "p50": 653.818437,
+        "p95": 768.289998,
+        "sd": 55.96421827862057
+      }
+    }
+  ],
+  "iters": 200,
+  "tests": {
+    "disclosure_any_3_of_7": true,
+    "disclosure_below_threshold": "Some(\"below threshold\")",
+    "disclosure_share_wrong_height": "Some(\"bad share\")",
+    "disclosure_share_wrong_request": "Some(\"bad share\")",
+    "dkg_detects_bad_share": true,
+    "dkg_holder_offline_in_product_round": true,
+    "dkg_rejects_n_below_2t_minus_1": true,
+    "encoding_round_trip": true,
+    "foreign_range_proof": "Some(\"range\")",
+    "forged_signature": "Some(\"signature\")",
+    "inconsistent_auditor_handle": "Some(\"validity\")",
+    "inconsistent_balance_handle": "Some(\"balance-handle\")",
+    "overspend_false_claim": "Some(\"balance\")",
+    "overspend_wrapped_claim": "Some(\"balance\")",
+    "receiver_decrypt_ok": true,
+    "regulator_balance_disclosure_ok": true,
+    "replay": "Some(\"nonce\")",
+    "sequential_tx_after_debit": true,
+    "spend_received_funds_after_rollover": true,
+    "tampered_commitment": "Some(\"signature\")",
+    "threshold_disclosure_ok": true,
+    "valid_tx": true
+  }
+}

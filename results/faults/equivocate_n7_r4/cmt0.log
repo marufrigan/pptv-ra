@@ -1,0 +1,3 @@
+E[2026-12-20|16:51:05.318] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26686: connect: connection refused"
+E[2026-12-20|16:51:09.698] failed to process message                    module=consensus height=4 round=0 peer=5019fb9f59524ed8591bc0a27c82a249f91e675d msg_type=*consensus.VoteMessage err="conflicting votes from validator 287A8DFA111C6AFD5D47F8F43B3F04D300C756CF"
+E[2026-12-20|16:51:23.210] SendTimeout                                  module=blocksync peer=c9c06923b90648adb0221717ba08b22d57956c1f reason="peer did not send us anything" timeout=15s

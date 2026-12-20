@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "PPTV-RA: confidential, auditable and accountable transaction validation for permissioned banking ledgers (prototype)"
+type: software
+authors:
+  - family-names: Farhan
+    given-names: Maruf
+version: 0.3.0
+date-released: 2026-12-20
+repository-code: "https://github.com/marufrigan/pptv-ra"
+keywords:
+  - permissioned blockchain
+  - CometBFT
+  - zero-knowledge proofs
+  - twisted ElGamal
+  - threshold disclosure
+  - verification sharding

@@ -49,8 +49,7 @@ pub struct Config {
     pub repeat: bool,
     pub k_rule: KRule,
     pub quarantine_blocks: u64,
-    pub theta: f64,
-    pub eps: f64,
+    /// Weight of the reputation record tau; tau drives no protocol decision.
     pub alpha: f64,
     pub revoke_after: u32,
     pub epoch_len: u64,
@@ -59,7 +58,7 @@ pub struct Config {
 }
 impl Default for Config {
     fn default() -> Self {
-        Config { mode: Mode::Sharded, repeat: true, k_rule: KRule::FPlusOne, quarantine_blocks: 50, theta: 0.6, eps: 0.05, alpha: 0.9,
+        Config { mode: Mode::Sharded, repeat: true, k_rule: KRule::FPlusOne, quarantine_blocks: 50, alpha: 0.9,
                  revoke_after: 3, epoch_len: 100, quota_per_epoch: 1000, threads: 1 }
     }
 }
@@ -474,7 +473,7 @@ impl State {
                 tr.tau = self.cfg.alpha * tr.tau + (1.0 - self.cfg.alpha) * s;
             }
             if proven.contains(&v) {
-                tr.tau = tr.tau.min(self.cfg.theta - self.cfg.eps); tr.quarantine = self.cfg.quarantine_blocks; tr.offences += 1;
+                tr.quarantine = self.cfg.quarantine_blocks; tr.offences += 1;
                 if tr.offences >= self.cfg.revoke_after { tr.revoked = true; }
             }
         }

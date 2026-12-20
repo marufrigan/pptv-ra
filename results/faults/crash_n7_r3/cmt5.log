@@ -1,0 +1,2 @@
+E[2026-12-20|16:43:21.369] SendTimeout                                  module=blocksync peer=d2d678d62ff4893c1070479460db802b50191d09 reason="peer did not send us anything" timeout=15s
+E[2026-12-20|16:43:26.655] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:26716} 8bc417bcd29973fe97390fdd6ab39dbfb7cf4ca7 out}" err=EOF

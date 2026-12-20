@@ -1,0 +1,2 @@
+E[2026-12-20|16:43:21.152] SendTimeout                                  module=blocksync peer=58d44111c1bb2f24b489cc9ee73edcae612ede77 reason="peer did not send us anything" timeout=15s
+E[2026-12-20|16:43:26.653] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:26716} 8bc417bcd29973fe97390fdd6ab39dbfb7cf4ca7 out}" err="read tcp 127.0.0.1:34624->127.0.0.1:26716: read: connection reset by peer"

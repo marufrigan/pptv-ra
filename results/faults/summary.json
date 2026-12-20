@@ -58,6 +58,263 @@
    "audits": [],
    "leak": null
   },
+  "accuser_n7_r2": {
+   "run": "accuser_n7_r2",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "6:accuser:0.2"
+   ],
+   "heights": [
+    3,
+    65
+   ],
+   "applied": 1501,
+   "dropped": 0,
+   "fallbacks": 5,
+   "disputes": 5,
+   "verifications_node0": 492,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 8,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 8,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 9,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 9,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 23.03984773131946,
+   "audits": [],
+   "leak": null
+  },
+  "accuser_n7_r3": {
+   "run": "accuser_n7_r3",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "6:accuser:0.2"
+   ],
+   "heights": [
+    3,
+    64
+   ],
+   "applied": 1501,
+   "dropped": 0,
+   "fallbacks": 6,
+   "disputes": 6,
+   "verifications_node0": 478,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 8,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 8,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 9,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 23.05294036337946,
+   "audits": [],
+   "leak": null
+  },
+  "accuser_n7_r4": {
+   "run": "accuser_n7_r4",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "6:accuser:0.2"
+   ],
+   "heights": [
+    3,
+    61
+   ],
+   "applied": 1501,
+   "dropped": 0,
+   "fallbacks": 3,
+   "disputes": 3,
+   "verifications_node0": 497,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 8,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 8,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "min_eligible": 6,
+   "tps": 23.0664023481321,
+   "audits": [],
+   "leak": null
+  },
+  "accuser_n7_r5": {
+   "run": "accuser_n7_r5",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "6:accuser:0.2"
+   ],
+   "heights": [
+    3,
+    63
+   ],
+   "applied": 1501,
+   "dropped": 0,
+   "fallbacks": 6,
+   "disputes": 6,
+   "verifications_node0": 530,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 8,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 8,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    },
+    {
+     "height": 9,
+     "holder": null,
+     "kind": "E4 signed INVALID on valid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 23.15821954794415,
+   "audits": [],
+   "leak": null
+  },
   "adaptive_n7": {
    "run": "adaptive_n7",
    "nodes": 7,
@@ -102,6 +359,198 @@
      "height": 43,
      "from": 5,
      "blocks": 39,
+     "invalid_seen": 13.0
+    }
+   ]
+  },
+  "adaptive_n7_r2": {
+   "run": "adaptive_n7_r2",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "6:lazy-after:40"
+   ],
+   "heights": [
+    3,
+    79
+   ],
+   "applied": 1314,
+   "dropped": 25,
+   "fallbacks": 61,
+   "disputes": 25,
+   "verifications_node0": 592,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 49,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 16.03318894515283,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 49,
+     "from": 4,
+     "blocks": 46,
+     "invalid_seen": 15.0
+    }
+   ]
+  },
+  "adaptive_n7_r3": {
+   "run": "adaptive_n7_r3",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "6:lazy-after:40"
+   ],
+   "heights": [
+    3,
+    83
+   ],
+   "applied": 1314,
+   "dropped": 26,
+   "fallbacks": 62,
+   "disputes": 26,
+   "verifications_node0": 591,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 43,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 16.015210793813303,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 43,
+     "from": 4,
+     "blocks": 40,
+     "invalid_seen": 13.0
+    }
+   ]
+  },
+  "adaptive_n7_r4": {
+   "run": "adaptive_n7_r4",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "6:lazy-after:40"
+   ],
+   "heights": [
+    3,
+    80
+   ],
+   "applied": 1314,
+   "dropped": 25,
+   "fallbacks": 130,
+   "disputes": 25,
+   "verifications_node0": 604,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 43,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 16.0427807486631,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 43,
+     "from": 5,
+     "blocks": 39,
+     "invalid_seen": 13.0
+    }
+   ]
+  },
+  "adaptive_n7_r5": {
+   "run": "adaptive_n7_r5",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "6:lazy-after:40"
+   ],
+   "heights": [
+    3,
+    84
+   ],
+   "applied": 1314,
+   "dropped": 26,
+   "fallbacks": 31,
+   "disputes": 26,
+   "verifications_node0": 550,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 43,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 15.893174643492143,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 43,
+     "from": 4,
+     "blocks": 40,
      "invalid_seen": 13.0
     }
    ]
@@ -432,6 +881,286 @@
    "audits": [],
    "leak": null
   },
+  "beyond_f_k2f1_r2": {
+   "run": "beyond_f_k2f1_r2",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "2f1",
+   "behaviour": [
+    "4:lazy",
+    "5:lazy",
+    "6:lazy"
+   ],
+   "heights": [
+    3,
+    98
+   ],
+   "applied": 1314,
+   "dropped": 31,
+   "fallbacks": 256,
+   "disputes": 27,
+   "verifications_node0": 1065,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 8,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 8,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 11,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 62,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 65,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 80,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 4,
+   "tps": 15.864775128282522,
+   "audits": [],
+   "leak": null
+  },
+  "beyond_f_k2f1_r3": {
+   "run": "beyond_f_k2f1_r3",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "2f1",
+   "behaviour": [
+    "4:lazy",
+    "5:lazy",
+    "6:lazy"
+   ],
+   "heights": [
+    3,
+    96
+   ],
+   "applied": 1314,
+   "dropped": 30,
+   "fallbacks": 232,
+   "disputes": 30,
+   "verifications_node0": 1024,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 13,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 61,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 64,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 67,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 4,
+   "tps": 15.864392046071933,
+   "audits": [],
+   "leak": null
+  },
+  "beyond_f_k2f1_r4": {
+   "run": "beyond_f_k2f1_r4",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "2f1",
+   "behaviour": [
+    "4:lazy",
+    "5:lazy",
+    "6:lazy"
+   ],
+   "heights": [
+    3,
+    94
+   ],
+   "applied": 1314,
+   "dropped": 30,
+   "fallbacks": 315,
+   "disputes": 29,
+   "verifications_node0": 1037,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 10,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 61,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 64,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 67,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 4,
+   "tps": 16.00896697084516,
+   "audits": [],
+   "leak": null
+  },
+  "beyond_f_k2f1_r5": {
+   "run": "beyond_f_k2f1_r5",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "2f1",
+   "behaviour": [
+    "4:lazy",
+    "5:lazy",
+    "6:lazy"
+   ],
+   "heights": [
+    3,
+    96
+   ],
+   "applied": 1314,
+   "dropped": 30,
+   "fallbacks": 244,
+   "disputes": 28,
+   "verifications_node0": 996,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 10,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 22,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 61,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 67,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 76,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 4,
+   "tps": 15.993768029504485,
+   "audits": [],
+   "leak": null
+  },
   "beyond_f_kf1": {
    "run": "beyond_f_kf1",
    "nodes": 7,
@@ -502,6 +1231,286 @@
    "audits": [],
    "leak": null
   },
+  "beyond_f_kf1_r2": {
+   "run": "beyond_f_kf1_r2",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "4:lazy",
+    "5:lazy",
+    "6:lazy"
+   ],
+   "heights": [
+    3,
+    105
+   ],
+   "applied": 1314,
+   "dropped": 33,
+   "fallbacks": 261,
+   "disputes": 31,
+   "verifications_node0": 777,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 10,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 61,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 64,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 70,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 4,
+   "tps": 15.817032801685224,
+   "audits": [],
+   "leak": null
+  },
+  "beyond_f_kf1_r3": {
+   "run": "beyond_f_kf1_r3",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "4:lazy",
+    "5:lazy",
+    "6:lazy"
+   ],
+   "heights": [
+    3,
+    105
+   ],
+   "applied": 1314,
+   "dropped": 33,
+   "fallbacks": 226,
+   "disputes": 31,
+   "verifications_node0": 719,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 13,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 16,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 61,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 73,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 79,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 4,
+   "tps": 15.916468821163816,
+   "audits": [],
+   "leak": null
+  },
+  "beyond_f_kf1_r4": {
+   "run": "beyond_f_kf1_r4",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "4:lazy",
+    "5:lazy",
+    "6:lazy"
+   ],
+   "heights": [
+    3,
+    99
+   ],
+   "applied": 1314,
+   "dropped": 31,
+   "fallbacks": 307,
+   "disputes": 28,
+   "verifications_node0": 804,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 10,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 13,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 61,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 64,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 73,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 4,
+   "tps": 15.951247936292123,
+   "audits": [],
+   "leak": null
+  },
+  "beyond_f_kf1_r5": {
+   "run": "beyond_f_kf1_r5",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "4:lazy",
+    "5:lazy",
+    "6:lazy"
+   ],
+   "heights": [
+    3,
+    102
+   ],
+   "applied": 1314,
+   "dropped": 32,
+   "fallbacks": 270,
+   "disputes": 28,
+   "verifications_node0": 786,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 8,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 11,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 20,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 65,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 4
+    },
+    {
+     "height": 68,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 5
+    },
+    {
+     "height": 74,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 4,
+   "tps": 15.849083913300445,
+   "audits": [],
+   "leak": null
+  },
   "crash_n7": {
    "run": "crash_n7",
    "nodes": 7,
@@ -531,6 +1540,134 @@
    ],
    "min_eligible": 7,
    "tps": 12.224122485544425,
+   "audits": [],
+   "leak": null
+  },
+  "crash_n7_r2": {
+   "run": "crash_n7_r2",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    33
+   ],
+   "applied": 1501,
+   "dropped": 0,
+   "fallbacks": 441,
+   "disputes": 0,
+   "verifications_node0": 948,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "min_eligible": 7,
+   "tps": 22.795614008443945,
+   "audits": [],
+   "leak": null
+  },
+  "crash_n7_r3": {
+   "run": "crash_n7_r3",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    36
+   ],
+   "applied": 1501,
+   "dropped": 0,
+   "fallbacks": 424,
+   "disputes": 0,
+   "verifications_node0": 906,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "min_eligible": 7,
+   "tps": 22.29351393901588,
+   "audits": [],
+   "leak": null
+  },
+  "crash_n7_r4": {
+   "run": "crash_n7_r4",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    28
+   ],
+   "applied": 1471,
+   "dropped": 0,
+   "fallbacks": 429,
+   "disputes": 0,
+   "verifications_node0": 938,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "min_eligible": 7,
+   "tps": 22.81999968973488,
+   "audits": [],
+   "leak": null
+  },
+  "crash_n7_r5": {
+   "run": "crash_n7_r5",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    30
+   ],
+   "applied": 1501,
+   "dropped": 0,
+   "fallbacks": 447,
+   "disputes": 0,
+   "verifications_node0": 946,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "min_eligible": 7,
+   "tps": 22.30477747232335,
    "audits": [],
    "leak": null
   },
@@ -576,6 +1713,156 @@
    "audits": [],
    "leak": null
   },
+  "equivocate_n4_r2": {
+   "run": "equivocate_n4_r2",
+   "nodes": 4,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    59
+   ],
+   "applied": 868,
+   "dropped": 0,
+   "fallbacks": 6,
+   "disputes": 0,
+   "verifications_node0": 301,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 6,
+     "holder": null,
+     "kind": "E1 duplicate vote",
+     "validator": 3
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 3,
+   "tps": 24.091703905187487,
+   "audits": [],
+   "leak": null
+  },
+  "equivocate_n4_r3": {
+   "run": "equivocate_n4_r3",
+   "nodes": 4,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    61
+   ],
+   "applied": 890,
+   "dropped": 0,
+   "fallbacks": 8,
+   "disputes": 0,
+   "verifications_node0": 336,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 8,
+     "holder": null,
+     "kind": "E1 duplicate vote",
+     "validator": 3
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 3,
+   "tps": 24.510478918234146,
+   "audits": [],
+   "leak": null
+  },
+  "equivocate_n4_r4": {
+   "run": "equivocate_n4_r4",
+   "nodes": 4,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    58
+   ],
+   "applied": 868,
+   "dropped": 0,
+   "fallbacks": 5,
+   "disputes": 0,
+   "verifications_node0": 305,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 4,
+     "holder": null,
+     "kind": "E1 duplicate vote",
+     "validator": 3
+    },
+    {
+     "height": 5,
+     "holder": null,
+     "kind": "E1 duplicate vote",
+     "validator": 3
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 3,
+   "tps": 24.107093262234073,
+   "audits": [],
+   "leak": null
+  },
+  "equivocate_n4_r5": {
+   "run": "equivocate_n4_r5",
+   "nodes": 4,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    4,
+    59
+   ],
+   "applied": 861,
+   "dropped": 0,
+   "fallbacks": 11,
+   "disputes": 0,
+   "verifications_node0": 300,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 6,
+     "holder": null,
+     "kind": "E1 duplicate vote",
+     "validator": 3
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "min_eligible": 3,
+   "tps": 24.31241881741684,
+   "audits": [],
+   "leak": null
+  },
   "equivocate_n7": {
    "run": "equivocate_n7",
    "nodes": 7,
@@ -611,6 +1898,158 @@
    ],
    "min_eligible": 6,
    "tps": 11.232298749971948,
+   "audits": [],
+   "leak": null
+  },
+  "equivocate_n7_r2": {
+   "run": "equivocate_n7_r2",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    41
+   ],
+   "applied": 1001,
+   "dropped": 0,
+   "fallbacks": 0,
+   "disputes": 0,
+   "verifications_node0": 307,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 5,
+     "holder": null,
+     "kind": "E1 duplicate vote",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 22.646034116103344,
+   "audits": [],
+   "leak": null
+  },
+  "equivocate_n7_r3": {
+   "run": "equivocate_n7_r3",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    43
+   ],
+   "applied": 1001,
+   "dropped": 0,
+   "fallbacks": 0,
+   "disputes": 0,
+   "verifications_node0": 330,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E1 duplicate vote",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 21.577926277214917,
+   "audits": [],
+   "leak": null
+  },
+  "equivocate_n7_r4": {
+   "run": "equivocate_n7_r4",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    42
+   ],
+   "applied": 1001,
+   "dropped": 0,
+   "fallbacks": 0,
+   "disputes": 0,
+   "verifications_node0": 325,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 5,
+     "holder": null,
+     "kind": "E1 duplicate vote",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 22.299946533594724,
+   "audits": [],
+   "leak": null
+  },
+  "equivocate_n7_r5": {
+   "run": "equivocate_n7_r5",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [],
+   "heights": [
+    3,
+    40
+   ],
+   "applied": 1001,
+   "dropped": 0,
+   "fallbacks": 0,
+   "disputes": 0,
+   "verifications_node0": 355,
+   "faulty_submitted": 0,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 9,
+     "holder": null,
+     "kind": "E1 duplicate vote",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 22.045059131851918,
    "audits": [],
    "leak": null
   },
@@ -800,6 +2239,132 @@
      "from": 28,
      "blocks": 10,
      "invalid_seen": 4.0
+    }
+   ]
+  },
+  "lazy_n10_r4": {
+   "run": "lazy_n10_r4",
+   "nodes": 10,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "9:lazy"
+   ],
+   "heights": [
+    3,
+    52
+   ],
+   "applied": 1314,
+   "dropped": 16,
+   "fallbacks": 117,
+   "disputes": 16,
+   "verifications_node0": 541,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 16,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 9
+    },
+    {
+     "height": 40,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 9
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "min_eligible": 9,
+   "tps": 16.26479180076249,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 16,
+     "from": 5,
+     "blocks": 12,
+     "invalid_seen": 4.0
+    },
+    {
+     "height": 40,
+     "from": 37,
+     "blocks": 4,
+     "invalid_seen": 2.0
+    }
+   ]
+  },
+  "lazy_n10_r5": {
+   "run": "lazy_n10_r5",
+   "nodes": 10,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "9:lazy"
+   ],
+   "heights": [
+    3,
+    43
+   ],
+   "applied": 1314,
+   "dropped": 13,
+   "fallbacks": 147,
+   "disputes": 13,
+   "verifications_node0": 588,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 13,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 9
+    },
+    {
+     "height": 37,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 9
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "min_eligible": 9,
+   "tps": 16.203817885858037,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 13,
+     "from": 5,
+     "blocks": 9,
+     "invalid_seen": 3.0
+    },
+    {
+     "height": 37,
+     "from": 34,
+     "blocks": 4,
+     "invalid_seen": 2.0
     }
    ]
   },
@@ -1005,6 +2570,144 @@
     {
      "height": 65,
      "from": 62,
+     "blocks": 4,
+     "invalid_seen": 1.0
+    }
+   ]
+  },
+  "lazy_n4_r4": {
+   "run": "lazy_n4_r4",
+   "nodes": 4,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "3:lazy"
+   ],
+   "heights": [
+    3,
+    132
+   ],
+   "applied": 1314,
+   "dropped": 42,
+   "fallbacks": 254,
+   "disputes": 38,
+   "verifications_node0": 623,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 7,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 3
+    },
+    {
+     "height": 31,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 3
+    },
+    {
+     "height": 67,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 3
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2
+   ],
+   "min_eligible": 3,
+   "tps": 15.943119221529276,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 7,
+     "from": 5,
+     "blocks": 3,
+     "invalid_seen": 1.0
+    },
+    {
+     "height": 31,
+     "from": 28,
+     "blocks": 4,
+     "invalid_seen": 2.0
+    },
+    {
+     "height": 67,
+     "from": 52,
+     "blocks": 16,
+     "invalid_seen": 2.0
+    }
+   ]
+  },
+  "lazy_n4_r5": {
+   "run": "lazy_n4_r5",
+   "nodes": 4,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "3:lazy"
+   ],
+   "heights": [
+    3,
+    133
+   ],
+   "applied": 1314,
+   "dropped": 43,
+   "fallbacks": 193,
+   "disputes": 38,
+   "verifications_node0": 601,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 10,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 3
+    },
+    {
+     "height": 40,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 3
+    },
+    {
+     "height": 64,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 3
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2
+   ],
+   "min_eligible": 3,
+   "tps": 15.75501786527901,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 10,
+     "from": 5,
+     "blocks": 6,
+     "invalid_seen": 2.0
+    },
+    {
+     "height": 40,
+     "from": 31,
+     "blocks": 10,
+     "invalid_seen": 2.0
+    },
+    {
+     "height": 64,
+     "from": 61,
      "blocks": 4,
      "invalid_seen": 1.0
     }
@@ -1226,6 +2929,150 @@
     }
    ]
   },
+  "lazy_n7_r4": {
+   "run": "lazy_n7_r4",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "6:lazy"
+   ],
+   "heights": [
+    3,
+    86
+   ],
+   "applied": 1314,
+   "dropped": 27,
+   "fallbacks": 71,
+   "disputes": 26,
+   "verifications_node0": 513,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 16,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 43,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 73,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 16.011893156560735,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 16,
+     "from": 5,
+     "blocks": 12,
+     "invalid_seen": 4.0
+    },
+    {
+     "height": 43,
+     "from": 37,
+     "blocks": 7,
+     "invalid_seen": 2.0
+    },
+    {
+     "height": 73,
+     "from": 64,
+     "blocks": 10,
+     "invalid_seen": 4.0
+    }
+   ]
+  },
+  "lazy_n7_r5": {
+   "run": "lazy_n7_r5",
+   "nodes": 7,
+   "mode": "sharded",
+   "krule": "f1",
+   "behaviour": [
+    "6:lazy"
+   ],
+   "heights": [
+    3,
+    81
+   ],
+   "applied": 1314,
+   "dropped": 26,
+   "fallbacks": 162,
+   "disputes": 26,
+   "verifications_node0": 550,
+   "faulty_submitted": 250,
+   "faulty_applied": 0,
+   "offences": [
+    {
+     "height": 9,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 36,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    },
+    {
+     "height": 66,
+     "holder": null,
+     "kind": "E2 signed VALID on invalid transfer",
+     "validator": 6
+    }
+   ],
+   "eligible_final": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "min_eligible": 6,
+   "tps": 16.04630715123095,
+   "audits": [],
+   "leak": null,
+   "detections": [
+    {
+     "height": 9,
+     "from": 4,
+     "blocks": 6,
+     "invalid_seen": 2.0
+    },
+    {
+     "height": 36,
+     "from": 30,
+     "blocks": 7,
+     "invalid_seen": 3.0
+    },
+    {
+     "height": 66,
+     "from": 57,
+     "blocks": 10,
+     "invalid_seen": 4.0
+    }
+   ]
+  },
   "norepeat_sharded_n4_r50": {
    "run": "norepeat_sharded_n4_r50",
    "nodes": 4,
@@ -1412,25 +3259,25 @@
  },
  "lazy_detection": {
   "4": {
-   "events": 9,
-   "invalid_seen_mean": 1.5555555555555556,
-   "invalid_seen_sd": 0.49690399499995325,
+   "events": 15,
+   "invalid_seen_mean": 1.6,
+   "invalid_seen_sd": 0.4898979485566356,
    "model_mean": 2.0,
-   "blocks_mean": 6.111111111111111
+   "blocks_mean": 6.533333333333333
   },
   "7": {
-   "events": 9,
-   "invalid_seen_mean": 2.3333333333333335,
-   "invalid_seen_sd": 1.1547005383792515,
+   "events": 15,
+   "invalid_seen_mean": 2.6666666666666665,
+   "invalid_seen_sd": 1.1352924243950935,
    "model_mean": 2.3333333333333335,
-   "blocks_mean": 5.666666666666667
+   "blocks_mean": 6.866666666666666
   },
   "10": {
-   "events": 6,
-   "invalid_seen_mean": 2.5,
-   "invalid_seen_sd": 1.5,
+   "events": 10,
+   "invalid_seen_mean": 2.6,
+   "invalid_seen_sd": 1.2806248474865698,
    "model_mean": 2.5,
-   "blocks_mean": 6.5
+   "blocks_mean": 6.8
   }
  }
 }

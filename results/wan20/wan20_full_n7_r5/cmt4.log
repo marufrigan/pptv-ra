@@ -1,0 +1,7 @@
+E[2026-12-20|17:26:36.306] Error dialing peer                           module=p2p err="auth failure: secret conn failed: read tcp 127.0.0.1:59130->127.0.0.1:30405: read: connection reset by peer"
+E[2026-12-20|17:27:26.888] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:34024} 96de2d60f69fd2c638a93361ccd0b9d558a44eda in}" err=EOF
+E[2026-12-20|17:27:26.888] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:34034} b4fbd6fe6972c1899a9f312496c122273edba059 in}" err=EOF
+E[2026-12-20|17:27:26.888] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30406} 995a2ff42a52f49cc6c936d895b9f7310b205a52 out}" err=EOF
+E[2026-12-20|17:27:26.888] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:34044} cf5b1c3864ad3ef53d60d4f36a5c923654089451 in}" err=EOF
+E[2026-12-20|17:27:26.888] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:44190} 33873c40cd24ff8bb141a752be3b6a5cd1decebd in}" err=EOF
+E[2026-12-20|17:27:26.889] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30405} 07eaf7748730e6676193dd285491536ad9bbdcef out}" err=EOF

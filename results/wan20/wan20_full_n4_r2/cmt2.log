@@ -1,0 +1,1 @@
+E[2026-12-20|17:15:22.088] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:44834} 94138893dd57cca156baa16a313d76a185e2931c in}" err=EOF

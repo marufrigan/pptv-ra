@@ -1,0 +1,1 @@
+{"out": "/home/claude/gh-pptv-ra/results/wan20/wan20_sharded_n4_r2", "heights": [3, 45], "applied": 801, "stats0": {"applied": 801, "disputes": 0, "dropped": 0, "evidence_accepted": 0, "evidence_rejected": 0, "fallbacks": 0, "height": 45, "pipeline": 0, "requests_denied": 0, "requests_logged": 0, "verifications": 426, "verify_ms": 4005.209524999999}}

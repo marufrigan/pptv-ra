@@ -1,0 +1,2 @@
+E[2026-12-20|17:16:14.083] Error dialing peer                           module=p2p err="auth failure: secret conn failed: EOF"
+E[2026-12-20|17:17:04.702] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30004} 13f559c39d41bd74541f02d7651d82324e625ef4 out}" err=EOF

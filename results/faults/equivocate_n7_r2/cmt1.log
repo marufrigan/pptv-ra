@@ -1,0 +1,2 @@
+E[2026-12-20|16:33:24.137] failed to process message                    module=consensus height=3 round=0 peer=1b96828ca18bc263d0ae20923933b82ad3731b63 msg_type=*consensus.VoteMessage err="conflicting votes from validator 80CFF0DE9371F3F152206B377830349E13127776"
+E[2026-12-20|16:33:38.539] SendTimeout                                  module=blocksync peer=faf5717a2f01a1c2b8805b9c3cd11bd72d26d98f reason="peer did not send us anything" timeout=15s

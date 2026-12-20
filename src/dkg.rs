@@ -68,6 +68,12 @@ fn feldman_round(p: &Params, n: usize, t: usize, cheat: Option<(usize, usize)>, 
 }
 
 pub fn run_dkg(p: &Params, n: usize, t: usize, cheat: Option<(usize, usize)>) -> Result<DkgOutput, String> {
+    run_dkg_with(p, n, t, cheat, &[])
+}
+
+/// As `run_dkg`, with the holders listed in `offline` silent in the product round (round 3).
+/// They still receive their shares in rounds 1 and 2 and can compute w_j once mu is published.
+pub fn run_dkg_with(p: &Params, n: usize, t: usize, cheat: Option<(usize, usize)>, offline: &[usize]) -> Result<DkgOutput, String> {
     if n < 2 * t - 1 { return Err(format!("inversion needs n >= 2t-1 (n={n}, t={t})")); }
     let mut cost = DkgCost::default();
     let (xs, fx) = feldman_round(p, n, t, cheat, &mut cost)?;
@@ -80,6 +86,7 @@ pub fn run_dkg(p: &Params, n: usize, t: usize, cheat: Option<(usize, usize)>) ->
     // Round 3: publish mu_j with M_j = x_j K_j and a DLEQ proof; verify each.
     let mut good: Vec<(u64, Scalar)> = vec![];
     for j in 0..n {
+        if offline.contains(&j) { continue; }
         let mu = xs[j] * ks[j]; let m = xs[j] * kj[j];
         let mut t1 = Transcript::new(b"PPTV-RA/dkg/inv"); t1.append_u64(b"j", j as u64);
         let pr = prove_dleq(&mut t1, &xs[j], &p.h(), &xj[j], &kj[j], &m);

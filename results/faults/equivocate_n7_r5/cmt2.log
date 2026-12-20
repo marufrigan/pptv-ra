@@ -1,0 +1,5 @@
+E[2026-12-20|17:00:12.065] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26716: connect: connection refused"
+E[2026-12-20|17:00:19.972] failed to process message                    module=consensus height=8 round=0 peer=d84542fb17b02e5a2d177343a63f930fc73e26e5 msg_type=*consensus.BlockPartMessage err="error part set invalid proof"
+E[2026-12-20|17:00:19.973] failed to process message                    module=consensus height=8 round=0 peer=d84542fb17b02e5a2d177343a63f930fc73e26e5 msg_type=*consensus.BlockPartMessage err="error part set invalid proof"
+E[2026-12-20|17:00:19.991] failed to process message                    module=consensus height=8 round=0 peer=b99a4a089cce4b40f69fdabc78935475a5ba6680 msg_type=*consensus.VoteMessage err="conflicting votes from validator 0DFA2E6837E1A28F41B78E2B2946864DD1037943"
+E[2026-12-20|17:00:20.079] failed to process message                    module=consensus height=8 round=0 peer=ee5cac02ad3c58d1f2c660a76c39f8fbea3d0b01 msg_type=*consensus.VoteMessage err="conflicting votes from validator 0DFA2E6837E1A28F41B78E2B2946864DD1037943"

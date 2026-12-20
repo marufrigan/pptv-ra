@@ -1,0 +1,4 @@
+E[2026-12-20|16:57:52.415] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26706: connect: connection refused"
+E[2026-12-20|16:57:52.947] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26696: connect: connection refused"
+E[2026-12-20|16:57:53.489] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26716: connect: connection refused"
+E[2026-12-20|16:58:10.283] SendTimeout                                  module=blocksync peer=5f9d165bcf77d5cb48a650669aae0aa30ca8577d reason="peer did not send us anything" timeout=15s

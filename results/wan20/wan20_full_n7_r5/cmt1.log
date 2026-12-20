@@ -1,0 +1,18 @@
+E[2026-12-20|17:27:26.885] Stopping abci.socketClient for error: read message: EOF module=abci-client connection=consensus
+E[2026-12-20|17:27:26.886] consensus connection terminated. Did the application crash? Please restart CometBFT module=proxy err="read message: EOF"
+E[2026-12-20|17:27:26.886] Stopping abci.socketClient for error: read message: EOF module=abci-client connection=mempool
+E[2026-12-20|17:27:26.886] Stopping abci.socketClient for error: read message: EOF module=abci-client connection=snapshot
+E[2026-12-20|17:27:26.886] Stopping abci.socketClient for error: read message: EOF module=abci-client connection=query
+E[2026-12-20|17:27:26.887] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30102} 96de2d60f69fd2c638a93361ccd0b9d558a44eda out}" err="read tcp 127.0.0.1:57510->127.0.0.1:30102: use of closed network connection"
+E[2026-12-20|17:27:26.887] error while stopping peer                    module=p2p error="already stopped"
+E[2026-12-20|17:27:26.887] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30104} 1319b85568dcef40f5d3aed0017d8be2c3704a7b out}" err="read tcp 127.0.0.1:60780->127.0.0.1:30104: use of closed network connection"
+E[2026-12-20|17:27:26.887] error while stopping peer                    module=p2p error="already stopped"
+E[2026-12-20|17:27:26.887] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:33146} 33873c40cd24ff8bb141a752be3b6a5cd1decebd in}" err="read tcp 127.0.0.1:26666->127.0.0.1:33146: use of closed network connection"
+E[2026-12-20|17:27:26.887] error while stopping peer                    module=p2p error="already stopped"
+E[2026-12-20|17:27:26.887] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30105} 07eaf7748730e6676193dd285491536ad9bbdcef out}" err="read tcp 127.0.0.1:34676->127.0.0.1:30105: use of closed network connection"
+E[2026-12-20|17:27:26.887] error while stopping peer                    module=p2p error="already stopped"
+E[2026-12-20|17:27:26.887] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30106} 995a2ff42a52f49cc6c936d895b9f7310b205a52 out}" err="read tcp 127.0.0.1:59532->127.0.0.1:30106: use of closed network connection"
+E[2026-12-20|17:27:26.888] error while stopping peer                    module=p2p error="already stopped"
+E[2026-12-20|17:27:26.888] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30103} cf5b1c3864ad3ef53d60d4f36a5c923654089451 out}" err="read tcp 127.0.0.1:43812->127.0.0.1:30103: use of closed network connection"
+E[2026-12-20|17:27:26.888] error while stopping peer                    module=p2p error="already stopped"
+E[2026-12-20|17:27:26.888] Error stopping pool                          module=blocksync err="already stopped"

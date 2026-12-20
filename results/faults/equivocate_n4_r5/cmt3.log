@@ -1,0 +1,15 @@
+E[2026-12-20|16:59:08.205] found conflicting vote from ourselves; did you unsafe_reset a validator? module=consensus height=5 round=0 type=SIGNED_MSG_TYPE_PREVOTE
+E[2026-12-20|16:59:08.205] failed to process message                    module=consensus height=5 round=0 peer=ca989285701bec74c1db72fe70b7519e50c4de40 msg_type=*consensus.VoteMessage err="conflicting votes from validator 1F303C6A2D396ED9C3F416E45D5E7DD01A5CE1DA"
+E[2026-12-20|16:59:22.218] SendTimeout                                  module=blocksync peer=4c2c8a817d6cb31e3f408834f15fe3ae6151ccf7 reason="peer did not send us anything" timeout=15s
+E[2026-12-20|16:59:44.212] prevote step: consensus deems this block invalid; prevoting nil module=consensus height=60 round=0 err="wrong Block.Header.LastBlockID.  Expected 6575A62E5C4E7D64C32D4DC78D05FDA975A16CD1941DD2DEE624BEE80BB5223E:1:ED1A43F27CA4, got F93618DF30442BA6AB6EA4AF307646BA6DAF0C4D0C509A31314E1470C5E83F8A:1:02FB0DA957BF"
+E[2026-12-20|16:59:46.156] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:50438} ca989285701bec74c1db72fe70b7519e50c4de40 in}" err="read tcp 127.0.0.1:26686->127.0.0.1:50438: read: connection reset by peer"
+E[2026-12-20|16:59:46.156] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:50428} 8210acddd523c73cd2dfcf62a7a49bccae0ea0ea in}" err="read tcp 127.0.0.1:26686->127.0.0.1:50428: read: connection reset by peer"
+E[2026-12-20|16:59:56.154] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:48486} ca989285701bec74c1db72fe70b7519e50c4de40 in}" err=EOF
+E[2026-12-20|16:59:56.154] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:48500} 8210acddd523c73cd2dfcf62a7a49bccae0ea0ea in}" err=EOF
+E[2026-12-20|17:00:06.258] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:60930} ca989285701bec74c1db72fe70b7519e50c4de40 in}" err=EOF
+E[2026-12-20|17:00:06.258] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:60922} 8210acddd523c73cd2dfcf62a7a49bccae0ea0ea in}" err=EOF
+E[2026-12-20|17:00:10.717] Stopping abci.socketClient for error: read message: EOF module=abci-client connection=query
+E[2026-12-20|17:00:10.717] Stopping abci.socketClient for error: read message: EOF module=abci-client connection=mempool
+E[2026-12-20|17:00:10.717] Stopping abci.socketClient for error: read message: EOF module=abci-client connection=consensus
+E[2026-12-20|17:00:10.717] query connection terminated. Did the application crash? Please restart CometBFT module=proxy err="read message: EOF"
+E[2026-12-20|17:00:10.717] Stopping abci.socketClient for error: read message: EOF module=abci-client connection=snapshot
