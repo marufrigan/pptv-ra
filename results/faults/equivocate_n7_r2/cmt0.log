@@ -1,0 +1,5 @@
+E[2026-12-20|16:33:20.857] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26686: connect: connection refused"
+E[2026-12-20|16:34:10.145] Stopping abci.socketClient for error: read message: EOF module=abci-client connection=query
+E[2026-12-20|16:34:10.145] Stopping abci.socketClient for error: read message: EOF module=abci-client connection=mempool
+E[2026-12-20|16:34:10.145] mempool connection terminated. Did the application crash? Please restart CometBFT module=proxy err="read message: EOF"
+E[2026-12-20|16:34:10.145] Stopping abci.socketClient for error: read message: EOF module=abci-client connection=consensus

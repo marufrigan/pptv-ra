@@ -12,6 +12,8 @@ plt.rcParams.update({"font.family": "Liberation Sans", "font.size": 7, "axes.lin
 R = "../../results/"
 F = "../"
 cb = json.load(open(R + "crypto_bench.json"))
+cm = json.load(open(R + "committee_bench.json"))   # 7-holder committee (t = 3): disclosure and key generation
+c73 = next(d for d in cm["disclosure_by_threshold"] if d["n"] == 7 and d["t"] == 3)
 lan = json.load(open(R + "lan/analysis.json"))
 flt = json.load(open(R + "faults/summary.json"))
 mdl = json.load(open(R + "model.json"))
@@ -21,7 +23,7 @@ MK = {4: "o", 7: "s", 10: "^"}
 fig, axs = plt.subplots(1, 4, figsize=(6.3, 2.05), dpi=600, gridspec_kw={"width_ratios": [1.55, 0.75, 1.0, 1.0]})
 a1, a2, a3, a4 = axs
 ops = [("Prove transfer", cb["create_ms"]), ("Verify transfer", cb["verify_ms"]), ("Apply to state", cb["apply_ms"]),
-       ("Receiver decrypt", cb["receiver_decrypt_ms"]), ("Share + DLEQ", cb["partial_decrypt_ms"]), ("Combine 3 of 5", cb["combine_3of5_ms"]),
+       ("Receiver decrypt", cb["receiver_decrypt_ms"]), ("Share + DLEQ", c73["partial_ms"]), ("Combine 3 of 7", c73["combine_ms"]),
        ("Ed25519 sign", cb["baseline_ed25519"]["sign_ms"]), ("Ed25519 verify", cb["baseline_ed25519"]["verify_ms"])]
 y = np.arange(len(ops))
 a1.barh(y, [o[1]["mean"] for o in ops], color=["#595959"] * 6 + ["white"] * 2, edgecolor="black", lw=0.6, height=0.65)
@@ -38,17 +40,22 @@ for (n, v), h, fc in zip(parts, ["", "////", "....", "xxxx"], ["#595959", "white
 a2.set_xlim(-0.5, 0.5); a2.set_xticks([]); a2.set_ylabel("Verify time (ms)"); a2.set_ylim(0, left * 1.55)
 a2.legend(fontsize=5.0, loc="upper center", handlelength=1.2, ncol=1, borderpad=0.3)
 a2.set_title("(b) Verify parts", fontsize=6.8)
-dk = cb["dkg"]
-a3.plot([d["n"] for d in dk], [d["total_ms_all_parties"]["mean"] for d in dk], "-o", color="black", ms=3, mfc="black", lw=0.8, label="all parties")
+dk = [d for d in cm["dkg"] if d["offline_in_product_round"] == 0]
+a3.errorbar([d["n"] for d in dk], [d["total_ms_all_parties"]["mean"] for d in dk], yerr=[d["total_ms_all_parties"]["sd"] for d in dk], fmt="-o", color="black", ms=3, mfc="black", lw=0.8, capsize=1.5, label="all parties")
 a3.plot([d["n"] for d in dk], [d["per_party_ms"] for d in dk], "--s", color="black", ms=3, mfc="white", lw=0.8, label="per party")
+off = next(d for d in cm["dkg"] if d["offline_in_product_round"] == 1)
+a3.plot([off["n"]], [off["total_ms_all_parties"]["mean"]], "x", color="black", ms=4.5, mew=0.9, label="7/3, one offline")
 for d in dk:
-    a3.annotate(f"{d['t']}/{d['n']}", (d["n"], d["total_ms_all_parties"]["mean"]), textcoords="offset points", xytext=(-5, 2) if d["n"] < 21 else (-6, -4), fontsize=5.0, ha="right")
-a3.set_xlabel("Committee size n (t = (n+1)/2)"); a3.set_ylabel("Key generation (ms)"); a3.legend(fontsize=5.2, loc="upper left")
+    off_xy, ha = {5: ((-4, 3), "right"), 7: ((-3, 9), "right"), 9: ((5, -7), "left"), 21: ((-6, -12), "right")}.get(d["n"], ((-5, 2), "right"))
+    a3.annotate(f"{d['t']}/{d['n']}", (d["n"], d["total_ms_all_parties"]["mean"]), textcoords="offset points", xytext=off_xy, fontsize=5.0, ha=ha)
+a3.set_xlabel("Committee size n"); a3.set_ylabel("Key generation (ms)"); a3.legend(fontsize=4.8, loc="upper left"); a3.set_xticks([5, 10, 15, 20]); a3.set_ylim(-30, max(d["total_ms_all_parties"]["mean"] + d["total_ms_all_parties"]["sd"] for d in dk) * 1.55)
 a3.set_title("(c) Dealer-free key generation", fontsize=6.8)
-thr = cb["disclosure_by_threshold"]; ts = np.arange(len(thr))
-a4.errorbar(ts, [d["ms"]["mean"] for d in thr], yerr=[d["ms"]["sd"] for d in thr], fmt="-o", color="black", ms=3, mfc="white", lw=0.8, capsize=2)
-a4.set_xticks(ts); a4.set_xticklabels([f"{d['t']}/{d['n']}" for d in thr], fontsize=5.6); a4.set_xlabel("Threshold t / committee n")
-a4.set_ylabel("Disclosure (ms)"); a4.set_ylim(0, max(d["ms"]["mean"] for d in thr) * 1.5); a4.set_title("(d) Logged disclosure", fontsize=6.8)
+thr = cm["disclosure_by_threshold"]; ts = np.arange(len(thr))
+a4.errorbar(ts, [d["ms"]["mean"] for d in thr], yerr=[[0] * len(thr), [max(0, d["ms"]["p95"] - d["ms"]["mean"]) for d in thr]], fmt="-o", color="black", ms=3, mfc="white", lw=0.8, capsize=2, label="mean, whisker p95")
+a4.plot(ts, [d["ms"]["p50"] for d in thr], "--s", color="black", ms=2.6, mfc="black", lw=0.7, label="median")
+a4.legend(fontsize=5.0, loc="upper left")
+a4.set_xticks(ts); a4.set_xticklabels([f"{d['t']}/{d['n']}" for d in thr], fontsize=5.6); a4.set_xlabel("Threshold t / holders n")
+a4.set_ylabel("Disclosure (ms)"); a4.set_ylim(0, max(d["ms"]["p95"] for d in thr) * 1.25); a4.set_title("(d) Logged disclosure", fontsize=6.8)
 for a in axs: a.tick_params(labelsize=5.8)
 fig.tight_layout(pad=0.35, w_pad=0.7); fig.savefig(F + "fig7_crypto.png", dpi=600); fig.savefig(F + "fig7_crypto.pdf"); plt.close(fig)
 

@@ -13,7 +13,7 @@ def adv(cx, cy, t):
 zone(0.1, 0.6, 1.7, 1.3, "Bank domain"); zone(2.05, 0.6, 2.2, 1.6, "Validator network (permissioned)")
 zone(4.5, 0.6, 1.7, 1.3, "Regulator domain"); zone(2.05, 2.45, 2.2, 0.9, "Replicated ledger")
 comp(0.3, 0.85, 1.3, 0.34, "Receiver wallet"); comp(0.3, 1.32, 1.3, 0.38, "Sender wallet / prover")
-comp(2.3, 0.92, 1.7, 0.38, "Validators / proposer"); comp(2.3, 1.55, 1.7, 0.34, "Trust engine")
+comp(2.3, 0.92, 1.7, 0.38, "Validators / proposer"); comp(2.3, 1.55, 1.7, 0.34, "Evidence engine")
 comp(4.7, 0.85, 1.3, 0.34, "Requester"); comp(4.7, 1.32, 1.3, 0.38, "Key-share holders")
 comp(2.3, 2.72, 1.7, 0.4, "Blocks, state, audit log")
 arrow(ax, [(1.6, 1.51), (1.92, 1.51), (1.92, 1.11), (2.3, 1.11)]); text(ax, 1.92, 1.62, "TLS", size=5.4)

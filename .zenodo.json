@@ -1,0 +1,8 @@
+{
+  "title": "PPTV-RA: confidential, auditable and accountable transaction validation for permissioned banking ledgers (prototype)",
+  "upload_type": "software",
+  "creators": [{"name": "Farhan, Maruf"}],
+  "description": "Rust prototype on CometBFT 0.38 (ABCI++) with accountable verification sharding, dealer-free threshold disclosure, the testnet driver, fault-injection scripts, analytical models and the raw results behind every table and figure of the paper.",
+  "keywords": ["permissioned blockchain", "CometBFT", "zero-knowledge proofs", "twisted ElGamal", "threshold disclosure", "verification sharding"],
+  "version": "0.3.0"
+}

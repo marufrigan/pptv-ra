@@ -25,12 +25,18 @@ Requires Rust 1.75 or later, CometBFT 0.38.x on the `PATH` (or `COMETBFT=/path/t
 
 ```bash
 cargo build --release
-target/release/bench 200 results/crypto_bench.json        # 21 tests and micro-benchmarks
+target/release/bench 200 results/crypto_bench.json        # tests and per-transfer micro-benchmarks
+target/release/bench 200 results/committee_bench.json committee   # 22 tests, 7-holder key generation and disclosure
 bash scripts/make_master.sh                              # keys and pre-signed transfer streams
 bash scripts/sweep_lan.sh                                # throughput and latency, n = 4, 7, 10, full and sharded
 bash scripts/run_faults.sh                               # lazy, beyond-f, false INVALID, equivocation, crash, adaptive, audit, WAN
+bash scripts/run_round2.sh                               # repeated saturation runs, proof checks off, withholding proposer
+bash scripts/run_round3.sh                               # fault scenarios up to five runs each, 7-holder disclosure runs
+bash scripts/run_wan20.sh                                # WAN below saturation, 20 transfers/s, 5 runs per setting
 python3 scripts/analyse.py results/lan > results/lan/analysis.json
 python3 scripts/analyse_faults.py results/faults
+python3 scripts/analyse.py results/repeats > results/repeats/analysis.json
+python3 scripts/analyse.py results/wan20 > results/wan20/analysis.json
 python3 sim/trust_model.py results/model.json
 python3 sim/latency_model.py results/crypto_bench.json results/latency_model.json
 cd figures/scripts && python3 fig_arch.py && python3 fig_misc.py && python3 fig_rev.py && python3 fig_eval.py && python3 flatten.py
@@ -51,20 +57,20 @@ The reported runs use one host with 2 vCPUs. Every validator is a separate Comet
 
 | Quantity | Value |
 |---|---|
-| Tests | 21 of 21 pass |
-| Prove / verify a transfer | 22.1 ms / 4.18 ms |
+| Tests | 22 of 22 pass |
+| Prove / verify a transfer | 22.1 ms / 4.18 ms per operation; 5.2 ms per transfer and thread for capacity (193/s) |
 | Record size | 2,136 bytes (range proof 736) |
-| 3-of-5 disclosure | 11.8 ms |
-| Dealer-free key generation, 5 holders | 10.9 ms in total, 3 rounds |
+| 3-of-7 disclosure | 13.4 ms mean, 2.0 ms median |
+| Dealer-free key generation, 7 holders, t = 3 | 37.0 ms in total, 3 rounds; 42.0 ms with one holder offline |
 | Verifications per transfer and validator, sharded, n = 4 / 7 / 10 | 0.50 / 0.43 / 0.42 |
 | Sustained throughput at 100 offered/s, 3 runs, n = 4: proof checks off / full / sharded | 187.7 / 55.2 / 74.9 transfers/s |
 | Proposer withholding all verdicts, n = 4 / 7 | 14.5% / 13.6% of transfers fall back; none applied wrongly |
-| Lazy verifier caught after (n = 4 / 7 / 10) | 1.6 / 2.3 / 2.5 invalid transfers |
+| Lazy verifier caught after (n = 4 / 7 / 10), 5 runs each | 1.6 / 2.7 / 2.6 invalid transfers (model n/k: 2.0 / 2.3 / 2.5) |
 | Crashed validator excluded | never |
 
 ## Results folder
 
-`results/crypto_bench.json` micro-benchmarks · `results/lan/` LAN sweep (per-block logs, submissions, summaries) · `results/faults/` fault-injection runs · `results/repeats/` repeated saturation runs, the proof-checks-off baseline and the withholding proposer · `results/model.json`, `results/latency_model.json` model outputs.
+`results/crypto_bench.json` micro-benchmarks · `results/committee_bench.json` 7-holder committee · `results/lan/` LAN sweep (per-block logs, submissions, summaries) · `results/faults/` fault-injection runs · `results/repeats/` repeated saturation runs, the proof-checks-off baseline and the withholding proposer · `results/wan20/` WAN runs below saturation · `results/audit7/` disclosure runs with 7 holders · `results/model.json`, `results/latency_model.json` model outputs.
 
 ## Licence
 

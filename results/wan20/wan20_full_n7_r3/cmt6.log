@@ -1,0 +1,7 @@
+E[2026-12-20|17:19:59.392] SendTimeout                                  module=blocksync peer=6a91b8447aaa4b908fb20d7cff83cf4faf151330 reason="peer did not send us anything" timeout=15s
+E[2026-12-20|17:20:31.516] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:47530} 40a2eda430570a4b72d299c255c09c5d437ced11 in}" err=EOF
+E[2026-12-20|17:20:31.516] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:47536} 3cb4c677ff256106b74d6d07f2e44943992624fb in}" err=EOF
+E[2026-12-20|17:20:31.516] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:47534} 6a91b8447aaa4b908fb20d7cff83cf4faf151330 in}" err=EOF
+E[2026-12-20|17:20:31.516] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:47500} c2d08b24b762ae863cf1310bfffb7e2e1e1c7e81 in}" err=EOF
+E[2026-12-20|17:20:31.516] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:47506} 90595834c851b45bc65f4ff58f9523df2eff3ea1 in}" err=EOF
+E[2026-12-20|17:20:31.516] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:47520} be18c6b11618d700c9009abd5c82543987bbe07d in}" err=EOF

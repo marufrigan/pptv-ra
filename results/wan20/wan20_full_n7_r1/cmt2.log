@@ -1,0 +1,6 @@
+E[2026-12-20|17:12:49.329] Error dialing peer                           module=p2p err="auth failure: secret conn failed: EOF"
+E[2026-12-20|17:12:49.446] Error dialing peer                           module=p2p err="auth failure: secret conn failed: EOF"
+E[2026-12-20|17:13:39.999] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30203} 0d6760edb0718995e12414a08dc87934f1c5a57a out}" err=EOF
+E[2026-12-20|17:13:39.999] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30204} 6f9441406864a85d1b778976cb5ad32bea3f1738 out}" err=EOF
+E[2026-12-20|17:13:40.000] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30206} 06ca5ae39451f1bf4a6985e9f3ea37ddcb4a8ac5 out}" err=EOF
+E[2026-12-20|17:13:40.000] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:49918} 322f1d47d0f3557823dd4960173e98680b7d7a9b in}" err=EOF

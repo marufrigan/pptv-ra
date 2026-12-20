@@ -55,8 +55,10 @@ NETS["LAN"]["bw"] = 1e9 / 8
 
 def main():
     cb = json.load(open(sys.argv[1])); out = sys.argv[2]
-    v = cb["verify_ms"]["mean"]; s = cb["tx_bytes"]["mean"]
-    res = {"inputs": {"verify_ms": v, "tx_bytes": s}, "dedicated": [], "shared_host": []}
+    # Capacity figure: one thread verifying back to back against a ledger snapshot (state lookup included),
+    # which is slower than the per-operation mean timed inside the creation loop.
+    v = 1e3 / cb["parallel_verify"][0]["tx_per_s"]; s = cb["tx_bytes"]["mean"]
+    res = {"inputs": {"verify_ms": v, "verify_ms_source": "1 / one-thread back-to-back rate", "tx_bytes": s}, "dedicated": [], "shared_host": []}
     for net in ["LAN", "WAN"]:
         for n in [4, 7, 10, 16, 31, 64]:
             for B in [100, 500, 1000]:

@@ -1,0 +1,1 @@
+{"out": "/home/claude/gh-pptv-ra/results/faults/accuser_n7_r2", "heights": [3, 65], "applied": 1501, "stats0": {"applied": 1501, "disputes": 5, "dropped": 0, "evidence_accepted": 0, "evidence_rejected": 0, "fallbacks": 5, "height": 65, "pipeline": 0, "requests_denied": 0, "requests_logged": 0, "verifications": 492, "verify_ms": 7138.0896770000045}}

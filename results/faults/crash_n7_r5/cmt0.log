@@ -1,0 +1,2 @@
+E[2026-12-20|17:01:03.436] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26686: connect: connection refused"
+E[2026-12-20|17:01:27.732] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:26716} f8680a5734a5ba95ca3d6790c240c35d85eb1c39 out}" err=EOF

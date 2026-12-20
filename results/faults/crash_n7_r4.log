@@ -1,0 +1,2 @@
+killed node6 at 20.0s
+{"out": "/home/claude/gh-pptv-ra/results/faults/crash_n7_r4", "heights": [3, 28], "applied": 1471, "stats0": {"applied": 1471, "disputes": 0, "dropped": 0, "evidence_accepted": 0, "evidence_rejected": 0, "fallbacks": 429, "height": 28, "pipeline": 30, "requests_denied": 0, "requests_logged": 0, "verifications": 938, "verify_ms": 14093.974263999973}}

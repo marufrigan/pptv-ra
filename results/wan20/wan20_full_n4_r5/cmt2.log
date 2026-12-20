@@ -1,0 +1,2 @@
+E[2026-12-20|17:25:42.918] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:45774} 1289141453586daa640d8ee9436070b4607fc0fb in}" err="read tcp 127.0.0.1:26676->127.0.0.1:45774: read: connection reset by peer"
+E[2026-12-20|17:25:42.918] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30203} 68d613fbfbf4463b00e0296a54c9fcd54e29d6ad out}" err="read tcp 127.0.0.1:51786->127.0.0.1:30203: read: connection reset by peer"

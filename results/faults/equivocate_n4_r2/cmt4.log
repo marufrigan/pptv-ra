@@ -1,0 +1,7 @@
+E[2026-12-20|16:32:31.985] SendTimeout                                  module=blocksync peer=f780bc74f5585cbc7a09cfc8aec02bf9567c5c38 reason="peer did not send us anything" timeout=15s
+E[2026-12-20|16:32:54.065] found conflicting vote from ourselves; did you unsafe_reset a validator? module=consensus height=60 round=0 type=SIGNED_MSG_TYPE_PRECOMMIT
+E[2026-12-20|16:32:54.065] failed to process message                    module=consensus height=61 round=0 peer=f780bc74f5585cbc7a09cfc8aec02bf9567c5c38 msg_type=*consensus.VoteMessage err="conflicting votes from validator 255442C7C865E4472D31994CF3DDA76FD85F461E"
+E[2026-12-20|16:32:54.066] found conflicting vote from ourselves; did you unsafe_reset a validator? module=consensus height=60 round=0 type=SIGNED_MSG_TYPE_PRECOMMIT
+E[2026-12-20|16:32:54.066] failed to process message                    module=consensus height=61 round=0 peer=bfd80c2b8f489c06762739dc57b918553950523d msg_type=*consensus.VoteMessage err="conflicting votes from validator 255442C7C865E4472D31994CF3DDA76FD85F461E"
+E[2026-12-20|16:32:54.068] found conflicting vote from ourselves; did you unsafe_reset a validator? module=consensus height=60 round=0 type=SIGNED_MSG_TYPE_PRECOMMIT
+E[2026-12-20|16:32:54.068] failed to process message                    module=consensus height=61 round=0 peer=71090244a96ecd941929d2c80f15981abf3300d3 msg_type=*consensus.VoteMessage err="conflicting votes from validator 255442C7C865E4472D31994CF3DDA76FD85F461E"

@@ -1,0 +1,6 @@
+E[2026-12-20|17:00:11.384] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26696: connect: connection refused"
+E[2026-12-20|17:00:11.566] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26716: connect: connection refused"
+E[2026-12-20|17:00:11.928] Error dialing peer                           module=p2p err="dial tcp 127.0.0.1:26706: connect: connection refused"
+E[2026-12-20|17:00:19.978] failed to process message                    module=consensus height=8 round=0 peer=d84542fb17b02e5a2d177343a63f930fc73e26e5 msg_type=*consensus.VoteMessage err="conflicting votes from validator 0DFA2E6837E1A28F41B78E2B2946864DD1037943"
+E[2026-12-20|17:00:20.000] failed to process message                    module=consensus height=8 round=0 peer=5ca1245c9579c435ce12a385ba0a3dfd55ce3726 msg_type=*consensus.VoteMessage err="conflicting votes from validator 0DFA2E6837E1A28F41B78E2B2946864DD1037943"
+E[2026-12-20|17:00:20.832] failed to process message                    module=consensus height=8 round=0 peer=16ff8f8c3371f2a1cee3c42b5bf12f531413ac23 msg_type=*consensus.VoteMessage err="conflicting votes from validator 0DFA2E6837E1A28F41B78E2B2946864DD1037943"

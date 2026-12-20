@@ -1,0 +1,6 @@
+E[2026-12-20|17:21:25.299] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30205} 8521319f0259a137855ec702c05a8ee985aa306a out}" err=EOF
+E[2026-12-20|17:21:25.299] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30203} 4a6d698442f3bb1b04d2eb3e9832c9591179d3ae out}" err=EOF
+E[2026-12-20|17:21:25.299] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:50714} 4d4403e7ed024aa8f3301143a7e8702203da0b41 in}" err=EOF
+E[2026-12-20|17:21:25.299] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:50720} 52ccc5ed394d9b611ba0b37485d888550f0d2687 in}" err=EOF
+E[2026-12-20|17:21:25.299] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30204} 6f388a13641f52c3e0a5bc61c796f6fa3e3b332c out}" err=EOF
+E[2026-12-20|17:21:25.299] Stopping peer for error                      module=p2p peer="Peer{MConn{127.0.0.1:30206} b8378954ba070554f6f0bbcc55d43f43e0babc99 out}" err=EOF

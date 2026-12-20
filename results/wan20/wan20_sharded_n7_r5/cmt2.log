@@ -1,0 +1,2 @@
+E[2026-12-20|17:27:28.068] Error dialing peer                           module=p2p err="auth failure: secret conn failed: read tcp 127.0.0.1:55746->127.0.0.1:30203: read: connection reset by peer"
+E[2026-12-20|17:27:45.866] SendTimeout                                  module=blocksync peer=45d7fd9178afddf55ea733cbd8ce7d8958a9365c reason="peer did not send us anything" timeout=15s

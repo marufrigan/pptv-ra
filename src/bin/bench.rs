@@ -29,10 +29,12 @@ fn main() {
     let args: Vec<String> = std::env::args().collect();
     let iters: usize = args.get(1).map(|s| s.parse().unwrap()).unwrap_or(100);
     let out = args.get(2).cloned().unwrap_or("crypto_bench.json".into());
+    // "committee": run the tests and the key-generation and disclosure benchmarks only.
+    let committee_only = args.get(3).map(|s| s == "committee").unwrap_or(false);
     let p = Params::new();
     let mut rng = rand::thread_rng();
     let t0 = Instant::now(); let bsgs = Bsgs::new(&p, 18); let bsgs_build_s = t0.elapsed().as_secs_f64();
-    let committee = run_dkg(&p, 5, 3, None).expect("dkg");
+    let committee = run_dkg(&p, 7, 3, None).expect("dkg"); // 7 holders, t = 3 (n >= 2t)
     let pk_a = committee.pk_a;
     let sh_of = |c: &DkgOutput, k: usize, tx: &Tx, cx: &ShareCtx| partial_decrypt(&p, c.shares[k].0, &c.shares[k].1, &c.vks[k], tx, cx);
     let start_bal = 1u64 << 50;
@@ -67,8 +69,8 @@ fn main() {
     let cb = ShareCtx { target: Target::Balance, ..c7 };
     let bsh: Vec<Share> = (0..3).map(|i| sh_of(&committee, i, &tx, &cb)).collect();
     tests.insert("regulator_balance_disclosure_ok".into(), json!(combine_disclose(&p, &bsgs, &committee.vks, 3, &tx, &cb, &bsh) == Ok(start_bal - 123_456_789_012)));
-    let other: Vec<Share> = [0usize, 2, 4].iter().map(|&i| sh_of(&committee, i, &tx, &c7)).collect();
-    tests.insert("disclosure_any_3_of_5".into(), json!(combine_disclose(&p, &bsgs, &committee.vks, 3, &tx, &c7, &other) == Ok(123_456_789_012)));
+    let other: Vec<Share> = [0usize, 3, 6].iter().map(|&i| sh_of(&committee, i, &tx, &c7)).collect();
+    tests.insert("disclosure_any_3_of_7".into(), json!(combine_disclose(&p, &bsgs, &committee.vks, 3, &tx, &c7, &other) == Ok(123_456_789_012)));
     // second transfer from the same sender after the first is applied (balance tracking)
     let tx2 = mk(&p, &banks[0], &ledger[&0], &ledger[&2].pk, &pk_a, 2, 42, Fault::None);
     tests.insert("sequential_tx_after_debit".into(), json!(verify_tx(&p, &ledger, &pk_a, &tx2, None).is_ok()));
@@ -82,9 +84,45 @@ fn main() {
     tests.insert("foreign_range_proof".into(), json!(format!("{:?}", verify_tx(&p, &ledger, &pk_a, &fr, None).err())));
     let rt = Tx::from_bytes(&tx2.to_bytes()).map(|t| t.to_bytes() == tx2.to_bytes()).unwrap_or(false);
     tests.insert("encoding_round_trip".into(), json!(rt));
-    tests.insert("dkg_detects_bad_share".into(), json!(run_dkg(&p, 5, 3, Some((1, 3))).map(|o| o.cost.complaints).unwrap_or(0) == 1));
+    tests.insert("dkg_detects_bad_share".into(), json!(run_dkg(&p, 7, 3, Some((1, 3))).map(|o| o.cost.complaints).unwrap_or(0) == 1));
+    // A holder that is offline in the product round: setup still succeeds (5 of the 6 remaining products
+    // suffice for 2t - 1 = 5) and the resulting shares, including the offline holder's, open a transfer.
+    let off_ok = match run_dkg_with(&p, 7, 3, None, &[4]) {
+        Ok(c) => { let s2 = Bank::new(&p, 98, 1 << 40); let st2 = genesis(&p, &s2);
+            let txo = mk(&p, &s2, &st2, &ledger[&1].pk, &c.pk_a, 1, 55_555, Fault::None); let co = ctx(9, &txo);
+            let sh: Vec<Share> = [1usize, 4, 5].iter().map(|&i| sh_of(&c, i, &txo, &co)).collect();
+            combine_disclose(&p, &bsgs, &c.vks, 3, &txo, &co, &sh) == Ok(55_555) }
+        Err(_) => false };
+    tests.insert("dkg_holder_offline_in_product_round".into(), json!(off_ok));
     tests.insert("dkg_rejects_n_below_2t_minus_1".into(), json!(run_dkg(&p, 4, 3, None).is_err()));
     println!("tests: {}", serde_json::Value::Object(tests.clone()));
+    if committee_only {
+        let mut thr = vec![];
+        for (nn, t) in [(5usize, 3usize), (7, 3), (7, 4), (9, 5), (13, 7)] {
+            let c = run_dkg(&p, nn, t, None).unwrap();
+            let s = Bank::new(&p, 99, 1 << 40); let st = genesis(&p, &s);
+            let mut v = vec![]; let mut pd = vec![]; let mut cb = vec![];
+            for i in 0..iters { // a fresh transfer with a log-uniform amount each time, as in the main loop
+                let amt = rand_amount(&mut rng);
+                let tx = mk(&p, &s, &st, &ledger[&1].pk, &c.pk_a, 1, amt, Fault::None); let cx = ctx(i as u64, &tx);
+                let a = Instant::now(); let sh: Vec<Share> = (0..t).map(|k| sh_of(&c, k, &tx, &cx)).collect(); pd.push(a.elapsed().as_secs_f64() * 1e3 / t as f64);
+                let b = Instant::now(); assert_eq!(combine_disclose(&p, &bsgs, &c.vks, t, &tx, &cx, &sh), Ok(amt)); cb.push(b.elapsed().as_secs_f64() * 1e3);
+                v.push(a.elapsed().as_secs_f64() * 1e3); }
+            thr.push(json!({"n": nn, "t": t, "ms": stats(&v), "partial_ms": stats(&pd), "combine_ms": stats(&cb)}));
+        }
+        let mut dkgb = vec![];
+        for (nn, t, off) in [(5usize, 3usize, vec![]), (7, 3, vec![]), (7, 3, vec![4usize]), (9, 5, vec![]), (13, 7, vec![]), (21, 11, vec![])] {
+            let mut v = vec![]; let mut cost = None;
+            for _ in 0..10 { let a = Instant::now(); let o = run_dkg_with(&p, nn, t, None, &off).unwrap(); v.push(a.elapsed().as_secs_f64() * 1e3); cost = Some(o.cost); }
+            let c = cost.unwrap();
+            dkgb.push(json!({"n": nn, "t": t, "offline_in_product_round": off.len(), "total_ms_all_parties": stats(&v), "per_party_ms": v.iter().sum::<f64>() / v.len() as f64 / nn as f64,
+                "broadcast_bytes": c.broadcast_bytes, "p2p_bytes": c.p2p_bytes, "rounds": c.rounds}));
+        }
+        let res = json!({"iters": iters, "tests": tests, "disclosure_by_threshold": thr, "dkg": dkgb});
+        std::fs::write(&out, serde_json::to_string_pretty(&res).unwrap()).unwrap();
+        println!("{}", serde_json::to_string_pretty(&res).unwrap());
+        return;
+    }
 
     // ---------------- micro-benchmarks ----------------
     let (mut create, mut verify, mut apply, mut dec, mut part, mut comb3, mut sizes) = (vec![], vec![], vec![], vec![], vec![], vec![], vec![]);
@@ -156,7 +194,7 @@ fn main() {
     let res = json!({
         "iters": iters, "cores": cores, "bsgs_build_s": bsgs_build_s, "tests": tests,
         "create_ms": stats(&create), "verify_ms": stats(&verify), "apply_ms": stats(&apply),
-        "receiver_decrypt_ms": stats(&dec), "partial_decrypt_ms": stats(&part), "combine_3of5_ms": stats(&comb3),
+        "receiver_decrypt_ms": stats(&dec), "partial_decrypt_ms": stats(&part), "combine_3of7_ms": stats(&comb3),
         "verify_breakdown_ms": {"signature": tm.sig_us / n / 1e3, "validity": tm.valid_us / n / 1e3, "balance": tm.bal_us / n / 1e3, "range": tm.range_us / n / 1e3},
         "tx_bytes": stats(&sizes), "range_proof_bytes": rp_len,
         "baseline_ed25519": {"sign_ms": stats(&bs), "verify_ms": stats(&bv), "tx_bytes": 8 + 8 + 8 + 4 + 4 + 64},

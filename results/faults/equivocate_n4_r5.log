@@ -1,0 +1,1 @@
+{"out": "/home/claude/gh-pptv-ra/results/faults/equivocate_n4_r5", "heights": [4, 59], "applied": 861, "stats0": {"applied": 861, "disputes": 0, "dropped": 0, "evidence_accepted": 0, "evidence_rejected": 0, "fallbacks": 11, "height": 59, "pipeline": 26, "requests_denied": 0, "requests_logged": 0, "verifications": 300, "verify_ms": 2235.4340079999997}}

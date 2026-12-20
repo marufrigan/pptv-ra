@@ -1,0 +1,2 @@
+E[2026-12-20|17:27:28.526] Error dialing peer                           module=p2p err="auth failure: secret conn failed: EOF"
+E[2026-12-20|17:27:46.482] SendTimeout                                  module=blocksync peer=551280d111a71f171477f004b4791bcd450de4be reason="peer did not send us anything" timeout=15s

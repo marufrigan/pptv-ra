@@ -1,5 +1,5 @@
 """Revised design figures: record layout (Fig. 2), sharded lifecycle (Fig. 3), logged disclosure (Fig. 4)
-and evidence-gated trust state machine (Fig. 5)."""
+and validator state machine (Fig. 5)."""
 from vstyle import *
 from fig_seq_helpers import lifelines, act, msg, selfmsg, frame
 
@@ -68,7 +68,7 @@ save(fig, "fig3_lifecycle")
 # ======================= Fig. 4: logged threshold disclosure =======================
 fig, ax = canvas(6.3, 4.0)
 X = [0.6, 1.85, 3.1, 4.4, 5.65]
-lifelines(ax, X, ["Regulator (requester)", "Audit contract", "Ledger", "Key-share holder i", "Trust engine"], 0.05, 3.95, w=1.05)
+lifelines(ax, X, ["Regulator (requester)", "Audit contract", "Ledger", "Key-share holder i", "Evidence engine"], 0.05, 3.95, w=1.05)
 Q, A, L, H, T = X
 act(ax, Q, 0.5, 0.7)
 msg(ax, Q, A, 0.62, r"Request($q$), $\sigma_{\mathrm{reg}}$", 1, size=5.6)
@@ -91,7 +91,7 @@ act(ax, T, 3.6, 3.88)
 msg(ax, T, H, 3.8, "quarantine holder's validator", 9, dashed=True, size=5.4)
 save(fig, "fig4_disclosure")
 
-# ======================= Fig. 5: evidence-gated trust =======================
+# ======================= Fig. 5: validator state machine =======================
 fig, ax = canvas(6.3, 2.6)
 def state(x, y, w, h, t, sub):
     rect(ax, x, y, w, h, fc=G1, lw=0.8, round_=0.1, z=3)

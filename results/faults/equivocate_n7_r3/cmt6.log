@@ -1,0 +1,11 @@
+E[2026-12-20|16:42:14.162] found conflicting vote from ourselves; did you unsafe_reset a validator? module=consensus height=3 round=0 type=SIGNED_MSG_TYPE_PREVOTE
+E[2026-12-20|16:42:14.162] failed to process message                    module=consensus height=3 round=0 peer=fe50297925a2ec97695d23e2d389e21764e37d58 msg_type=*consensus.VoteMessage err="conflicting votes from validator 867BCC93302C4641C7DDF17C67B87FEB0004E905"
+E[2026-12-20|16:42:14.190] found conflicting vote from ourselves; did you unsafe_reset a validator? module=consensus height=3 round=0 type=SIGNED_MSG_TYPE_PREVOTE
+E[2026-12-20|16:42:14.190] failed to process message                    module=consensus height=3 round=0 peer=924e5b63d46a4a3541245e8ac0cb4c347107b55e msg_type=*consensus.VoteMessage err="conflicting votes from validator 867BCC93302C4641C7DDF17C67B87FEB0004E905"
+E[2026-12-20|16:42:14.199] found conflicting vote from ourselves; did you unsafe_reset a validator? module=consensus height=3 round=0 type=SIGNED_MSG_TYPE_PREVOTE
+E[2026-12-20|16:42:14.200] failed to process message                    module=consensus height=3 round=0 peer=42978ca0bc97ad026c37c1086478cfe43cb7828d msg_type=*consensus.VoteMessage err="conflicting votes from validator 867BCC93302C4641C7DDF17C67B87FEB0004E905"
+E[2026-12-20|16:42:14.210] found conflicting vote from ourselves; did you unsafe_reset a validator? module=consensus height=3 round=0 type=SIGNED_MSG_TYPE_PREVOTE
+E[2026-12-20|16:42:14.210] failed to process message                    module=consensus height=3 round=0 peer=455618250b3342b967673a7a656079e8e2234e50 msg_type=*consensus.VoteMessage err="conflicting votes from validator 867BCC93302C4641C7DDF17C67B87FEB0004E905"
+E[2026-12-20|16:42:14.435] found conflicting vote from ourselves; did you unsafe_reset a validator? module=consensus height=3 round=0 type=SIGNED_MSG_TYPE_PRECOMMIT
+E[2026-12-20|16:42:14.435] failed to process message                    module=consensus height=3 round=0 peer= msg_type=*consensus.VoteMessage err="conflicting votes from validator 867BCC93302C4641C7DDF17C67B87FEB0004E905"
+E[2026-12-20|16:42:29.484] SendTimeout                                  module=blocksync peer=924e5b63d46a4a3541245e8ac0cb4c347107b55e reason="peer did not send us anything" timeout=15s
